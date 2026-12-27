@@ -1,0 +1,3 @@
+expense_date,category,description,amount,department_id,vendor
+2026-01-20,Training,Demo workshop,1250.0,3,Demo Training Co.
+2026-02-10,Marketing,Demo campaign,3200.0,7,Demo Media

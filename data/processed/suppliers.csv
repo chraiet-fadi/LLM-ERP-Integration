@@ -1,0 +1,19 @@
+id,name,contact_name,email,phone,country,category,rating,payment_terms,created_at,product_count
+3,Atlas Digital Supply,Omar Al Farsi,sales@atlasdigitalsupply.example,+1-555-195-1467,United Arab Emirates,Electronics,3.6,Net 30,2018-03-10 09:00:00.000000,4
+8,CedarCraft Interiors,Ayse Demir,sales@cedarcraftinteriors.example,+1-555-800-6649,Turkey,Furniture,3.9,Net 45,2019-03-10 09:00:00.000000,3
+10,CloudBridge Software,Sarah Mitchell,sales@cloudbridgesoftware.example,+1-555-220-8433,United States,Software,4.8,Net 45,2018-03-10 09:00:00.000000,3
+11,CodeNest Systems,Arjun Mehta,sales@codenestsystems.example,+1-555-390-5627,India,Software,4.1,Net 30,2020-03-10 09:00:00.000000,3
+6,EuroOffice Supplies,Piotr Nowak,sales@euroofficesupplies.example,+1-555-911-3158,Poland,Office Supplies,3.1,Net 30,2020-03-10 09:00:00.000000,3
+4,GreenLeaf Paper Co.,Emily Carter,sales@greenleafpaperco.example,+1-555-931-7203,Canada,Office Supplies,4.5,Net 30,2016-03-10 09:00:00.000000,4
+16,IronWorks Industrial,Hans Bauer,sales@ironworksindustrial.example,+1-555-529-2485,Germany,Industrial,4.4,Net 45,2018-03-10 09:00:00.000000,2
+15,LinkPro Cables,Zhang Wei,sales@linkprocables.example,+1-555-154-2257,China,Accessories,2.9,Net 60,2018-03-10 09:00:00.000000,3
+18,Mekanika Parts,Youssef Alaoui,sales@mekanikaparts.example,+1-555-430-5544,Morocco,Industrial,3.2,Net 30,2017-03-10 09:00:00.000000,3
+7,NordicWorks Furniture,Erik Lindqvist,sales@nordicworksfurniture.example,+1-555-388-8217,Sweden,Furniture,4.6,Net 60,2018-03-10 09:00:00.000000,2
+1,NovaTech Components,Klaus Weber,sales@novatechcomponents.example,+1-555-932-5713,Germany,Electronics,4.7,2/10 Net 30,2020-03-10 09:00:00.000000,4
+5,OfficePro Wholesale,Michael Brooks,sales@officeprowholesale.example,+1-555-852-8591,United States,Office Supplies,4.0,Net 45,2020-03-10 09:00:00.000000,3
+2,Pacific Micro Systems,Wei Lin Tan,sales@pacificmicrosystems.example,+1-555-191-1839,Singapore,Electronics,4.2,Net 30,2020-03-10 09:00:00.000000,4
+13,PixelGear Accessories,Li Chen,sales@pixelgearaccessories.example,+1-555-804-4465,China,Accessories,4.0,Net 60,2019-03-10 09:00:00.000000,3
+12,SecureLayer Labs,James Whitfield,sales@securelayerlabs.example,+1-555-870-8502,United Kingdom,Software,3.8,Net 60,2018-03-10 09:00:00.000000,2
+17,SteelCore Manufacturing,Robert Hayes,sales@steelcoremanufacturing.example,+1-555-643-3092,United States,Industrial,3.7,Net 45,2017-03-10 09:00:00.000000,3
+14,TravelTech Essentials,Minh Nguyen,sales@traveltechessentials.example,+1-555-674-3247,Vietnam,Accessories,3.5,Net 30,2017-03-10 09:00:00.000000,2
+9,UrbanFit Contract,Carlos Ruiz,sales@urbanfitcontract.example,+1-555-654-8010,Spain,Furniture,3.4,2/10 Net 30,2019-03-10 09:00:00.000000,3
