@@ -1,0 +1,90 @@
+id,product_id,sku,product_name,category,warehouse_id,warehouse_name,warehouse_city,quantity_on_hand,reorder_level,max_stock_level,last_restocked_at,unit_cost,unit_price,stock_value,retail_value,stock_status
+1,1,ELC-001,"4K Monitor 27""",Electronics,3,WH-Dubai,Dubai,12,45,353,2026-10-26,188.31,429.0,2259.72,5148.0,Low Stock
+2,1,ELC-001,"4K Monitor 27""",Electronics,2,WH-Rotterdam,Rotterdam,80,22,184,2026-10-29,188.31,429.0,15064.8,34320.0,Healthy
+21,13,OFF-001,A4 Copy Paper (500),Office Supplies,1,WH-Casablanca,Casablanca,812,205,1447,2026-10-21,5.72,6.5,4644.64,5278.0,Healthy
+20,13,OFF-001,A4 Copy Paper (500),Office Supplies,5,WH-Singapore,Singapore,165,394,2947,2026-11-17,5.72,6.5,943.8,1072.5,Low Stock
+50,32,SFT-002,Analytics Add-on,Software,4,WH-Atlanta,Atlanta,153,35,256,2026-10-20,234.39,450.0,35861.67,68850.0,Healthy
+57,38,SFT-008,BI Dashboard License,Software,2,WH-Rotterdam,Rotterdam,120,23,207,2026-10-28,255.27,520.0,30632.4,62400.0,Healthy
+17,11,ELC-011,Barcode Scanner,Electronics,4,WH-Atlanta,Atlanta,223,53,355,2026-10-30,44.27,89.0,9872.21,19847.0,Healthy
+18,11,ELC-011,Barcode Scanner,Electronics,5,WH-Singapore,Singapore,110,29,197,2026-10-20,44.27,89.0,4869.7,9790.0,Healthy
+45,27,FUR-005,Bookshelf 5-Tier,Furniture,4,WH-Atlanta,Atlanta,90,17,158,2026-10-16,103.66,189.0,9329.4,17010.0,Healthy
+53,35,SFT-005,CRM Integration Pack,Software,4,WH-Atlanta,Atlanta,139,47,332,2026-11-14,148.96,350.0,20705.44,48650.0,Healthy
+62,41,ACC-003,Cable Management Kit,Accessories,1,WH-Casablanca,Casablanca,1273,291,1939,2026-11-16,10.14,21.0,12908.22,26733.0,Healthy
+63,41,ACC-003,Cable Management Kit,Accessories,3,WH-Dubai,Dubai,359,154,1008,2026-11-14,10.14,21.0,3640.26,7539.0,Healthy
+54,36,SFT-006,Cloud Backup 1TB,Software,4,WH-Atlanta,Atlanta,148,29,265,2026-10-23,87.52,180.0,12952.96,26640.0,Healthy
+55,36,SFT-006,Cloud Backup 1TB,Software,1,WH-Casablanca,Casablanca,71,17,154,2026-11-04,87.52,180.0,6213.92,12780.0,Healthy
+13,8,ELC-008,Conference Camera,Electronics,1,WH-Casablanca,Casablanca,119,27,177,2026-11-08,153.25,349.0,18236.75,41531.0,Healthy
+44,26,FUR-004,Conference Table 8-Seat,Furniture,1,WH-Casablanca,Casablanca,29,6,44,2026-11-13,509.82,1290.0,14784.78,37410.0,Healthy
+82,51,IND-005,Conveyor Belt Roll,Industrial,1,WH-Casablanca,Casablanca,196,36,295,2026-11-08,164.44,410.0,32230.24,80360.0,Healthy
+83,51,IND-005,Conveyor Belt Roll,Industrial,5,WH-Singapore,Singapore,98,18,167,2026-10-20,164.44,410.0,16115.12,40180.0,Healthy
+39,22,OFF-010,Desk Organizer,Office Supplies,2,WH-Rotterdam,Rotterdam,214,77,537,2026-11-13,9.69,24.0,2073.66,5136.0,Healthy
+38,22,OFF-010,Desk Organizer,Office Supplies,5,WH-Singapore,Singapore,846,230,1565,2026-11-17,9.69,24.0,8197.74,20304.0,Healthy
+29,17,OFF-005,Document Folder Set,Office Supplies,4,WH-Atlanta,Atlanta,283,96,714,2026-10-31,3.41,7.9,965.03,2235.7,Healthy
+28,17,OFF-005,Document Folder Set,Office Supplies,3,WH-Dubai,Dubai,647,217,1716,2026-10-29,3.41,7.9,2206.27,5111.3,Healthy
+49,31,SFT-001,ERP Core License,Software,2,WH-Rotterdam,Rotterdam,158,42,359,2026-11-13,584.24,1200.0,92309.92,189600.0,Healthy
+5,3,ELC-003,Ergonomic Mouse,Electronics,1,WH-Casablanca,Casablanca,235,76,566,2026-10-23,19.63,39.0,4613.05,9165.0,Healthy
+6,3,ELC-003,Ergonomic Mouse,Electronics,2,WH-Rotterdam,Rotterdam,116,24,179,2026-10-30,19.63,39.0,2277.08,4524.0,Healthy
+41,23,FUR-001,Ergonomic Office Chair,Furniture,1,WH-Casablanca,Casablanca,79,19,143,2026-10-27,190.84,389.0,15076.36,30731.0,Healthy
+40,23,FUR-001,Ergonomic Office Chair,Furniture,2,WH-Rotterdam,Rotterdam,14,47,353,2026-11-09,190.84,389.0,2671.76,5446.0,Low Stock
+43,25,FUR-003,Filing Cabinet 3-Drawer,Furniture,1,WH-Casablanca,Casablanca,92,8,92,2026-10-24,116.93,229.0,10757.56,21068.0,Healthy
+22,14,OFF-002,Gel Pen Pack,Office Supplies,4,WH-Atlanta,Atlanta,960,267,2446,2026-10-26,3.7,4.2,3552.0,4032.0,Healthy
+23,14,OFF-002,Gel Pen Pack,Office Supplies,2,WH-Rotterdam,Rotterdam,579,130,976,2026-10-18,3.7,4.2,2142.3,2431.8,Healthy
+72,46,ACC-008,HDMI Cable 2m,Accessories,4,WH-Atlanta,Atlanta,304,55,510,2026-11-09,12.32,14.0,3745.28,4256.0,Healthy
+73,46,ACC-008,HDMI Cable 2m,Accessories,1,WH-Casablanca,Casablanca,146,30,238,2026-11-03,12.32,14.0,1798.72,2044.0,Healthy
+51,33,SFT-003,HR Payroll Module,Software,4,WH-Atlanta,Atlanta,129,35,238,2026-10-27,198.79,380.0,25643.91,49020.0,Healthy
+24,15,OFF-003,Heavy-Duty Stapler,Office Supplies,1,WH-Casablanca,Casablanca,611,213,1512,2026-11-26,8.57,18.0,5236.27,10998.0,Healthy
+25,15,OFF-003,Heavy-Duty Stapler,Office Supplies,3,WH-Dubai,Dubai,238,72,600,2026-11-10,8.57,18.0,2039.66,4284.0,Healthy
+75,47,IND-001,Hydraulic Valve,Industrial,2,WH-Rotterdam,Rotterdam,94,23,154,2026-10-21,112.46,240.0,10571.24,22560.0,Healthy
+74,47,IND-001,Hydraulic Valve,Industrial,5,WH-Singapore,Singapore,37,53,448,2026-11-01,112.46,240.0,4161.02,8880.0,Low Stock
+79,49,IND-003,Industrial Sensor,Industrial,1,WH-Casablanca,Casablanca,170,60,388,2026-11-02,73.93,135.0,12568.1,22950.0,Healthy
+78,49,IND-003,Industrial Sensor,Industrial,3,WH-Dubai,Dubai,630,133,943,2026-11-22,73.93,135.0,46575.9,85050.0,Healthy
+35,20,OFF-008,Ink Cartridge Set,Office Supplies,4,WH-Atlanta,Atlanta,59,16,120,2026-11-26,24.24,48.0,1430.16,2832.0,Healthy
+34,20,OFF-008,Ink Cartridge Set,Office Supplies,1,WH-Casablanca,Casablanca,350,32,350,2026-11-09,24.24,48.0,8484.0,16800.0,Healthy
+52,34,SFT-004,Inventory Scanner App,Software,1,WH-Casablanca,Casablanca,118,40,284,2026-10-25,121.06,220.0,14285.08,25960.0,Healthy
+60,40,ACC-002,Laptop Stand Aluminium,Accessories,2,WH-Rotterdam,Rotterdam,694,203,1395,2026-10-17,26.49,55.0,18384.06,38170.0,Healthy
+61,40,ACC-002,Laptop Stand Aluminium,Accessories,5,WH-Singapore,Singapore,525,96,808,2026-10-20,26.49,55.0,13907.25,28875.0,Healthy
+8,5,ELC-005,Laser Printer,Electronics,5,WH-Singapore,Singapore,20,5,31,2026-10-17,175.7,319.0,3514.0,6380.0,Healthy
+48,30,FUR-008,Locker Unit 6-Door,Furniture,1,WH-Casablanca,Casablanca,42,10,78,2026-11-06,251.07,479.0,10544.94,20118.0,Healthy
+46,28,FUR-006,Monitor Arm Dual,Furniture,1,WH-Casablanca,Casablanca,211,51,353,2026-10-30,48.16,119.0,10161.76,25109.0,Healthy
+7,4,ELC-004,Network Switch 24-Port,Electronics,3,WH-Dubai,Dubai,171,33,290,2026-10-23,125.26,289.0,21419.46,49419.0,Healthy
+14,9,ELC-009,Noise-Cancelling Headset,Electronics,4,WH-Atlanta,Atlanta,0,101,661,2026-10-26,70.98,149.0,0.0,0.0,Out of Stock
+15,9,ELC-009,Noise-Cancelling Headset,Electronics,2,WH-Rotterdam,Rotterdam,144,38,250,2026-11-14,70.98,149.0,10221.12,21456.0,Healthy
+85,52,IND-006,Pneumatic Cylinder,Industrial,1,WH-Casablanca,Casablanca,131,33,235,2026-10-26,69.26,175.0,9073.06,22925.0,Healthy
+84,52,IND-006,Pneumatic Cylinder,Industrial,2,WH-Rotterdam,Rotterdam,342,112,818,2026-11-07,69.26,175.0,23686.92,59850.0,Healthy
+9,6,ELC-006,Portable SSD 1TB,Electronics,1,WH-Casablanca,Casablanca,0,110,824,2026-11-05,70.3,129.0,0.0,0.0,Out of Stock
+10,6,ELC-006,Portable SSD 1TB,Electronics,5,WH-Singapore,Singapore,180,52,345,2026-11-25,70.3,129.0,12654.0,23220.0,Healthy
+86,53,IND-007,Power Supply 24V,Industrial,4,WH-Atlanta,Atlanta,232,68,571,2026-10-25,47.35,95.0,10985.2,22040.0,Healthy
+87,53,IND-007,Power Supply 24V,Industrial,1,WH-Casablanca,Casablanca,165,34,306,2026-11-11,47.35,95.0,7812.75,15675.0,Healthy
+47,29,FUR-007,Reception Sofa,Furniture,5,WH-Singapore,Singapore,156,12,156,2026-11-16,469.16,849.0,73188.96,132444.0,Healthy
+19,12,ELC-012,"Rugged Tablet 10""",Electronics,2,WH-Rotterdam,Rotterdam,146,30,260,2026-10-22,288.11,549.0,42064.06,80154.0,Healthy
+80,50,IND-004,Safety Helmet,Industrial,4,WH-Atlanta,Atlanta,479,109,992,2026-11-16,12.85,32.0,6155.15,15328.0,Healthy
+81,50,IND-004,Safety Helmet,Industrial,1,WH-Casablanca,Casablanca,167,58,440,2026-10-23,12.85,32.0,2145.95,5344.0,Healthy
+71,45,ACC-007,Screen Cleaning Kit,Accessories,4,WH-Atlanta,Atlanta,491,114,795,2026-10-29,6.29,12.0,3088.39,5892.0,Healthy
+70,45,ACC-007,Screen Cleaning Kit,Accessories,1,WH-Casablanca,Casablanca,843,221,1575,2026-10-30,6.29,12.0,5302.47,10116.0,Healthy
+56,37,SFT-007,Security Suite Annual,Software,4,WH-Atlanta,Atlanta,159,45,307,2026-10-27,103.25,260.0,16416.75,41340.0,Healthy
+36,21,OFF-009,Shipping Labels Roll,Office Supplies,1,WH-Casablanca,Casablanca,0,284,1940,2026-11-02,6.42,12.0,0.0,0.0,Out of Stock
+37,21,OFF-009,Shipping Labels Roll,Office Supplies,3,WH-Dubai,Dubai,530,156,1015,2026-11-27,6.42,12.0,3402.6,6360.0,Healthy
+16,10,ELC-010,Smart Label Printer,Electronics,1,WH-Casablanca,Casablanca,134,38,319,2026-11-08,116.67,219.0,15633.78,29346.0,Healthy
+42,24,FUR-002,Standing Desk 140cm,Furniture,5,WH-Singapore,Singapore,156,56,398,2026-11-14,237.87,599.0,37107.72,93444.0,Healthy
+76,48,IND-002,Steel Bearing Set,Industrial,1,WH-Casablanca,Casablanca,60,116,821,2026-11-04,41.47,85.0,2488.2,5100.0,Low Stock
+77,48,IND-002,Steel Bearing Set,Industrial,2,WH-Rotterdam,Rotterdam,110,43,310,2026-11-04,41.47,85.0,4561.7,9350.0,Healthy
+26,16,OFF-004,Sticky Notes Cube,Office Supplies,3,WH-Dubai,Dubai,905,311,2263,2026-10-18,1.73,3.5,1565.65,3167.5,Healthy
+27,16,OFF-004,Sticky Notes Cube,Office Supplies,2,WH-Rotterdam,Rotterdam,316,109,890,2026-11-24,1.73,3.5,546.68,1106.0,Healthy
+67,43,ACC-005,Surge Protector 6-Outlet,Accessories,4,WH-Atlanta,Atlanta,413,118,791,2026-10-19,13.75,29.0,5678.75,11977.0,Healthy
+66,43,ACC-005,Surge Protector 6-Outlet,Accessories,2,WH-Rotterdam,Rotterdam,869,212,1688,2026-11-18,13.75,29.0,11948.75,25201.0,Healthy
+88,54,IND-008,Thermal Insulation Sheet,Industrial,2,WH-Rotterdam,Rotterdam,362,66,539,2026-11-20,26.41,58.0,9560.42,20996.0,Healthy
+89,54,IND-008,Thermal Insulation Sheet,Industrial,5,WH-Singapore,Singapore,193,32,303,2026-10-23,26.41,58.0,5097.13,11194.0,Healthy
+32,19,OFF-007,Toner Cartridge,Office Supplies,1,WH-Casablanca,Casablanca,204,284,1850,2026-11-07,30.82,74.0,6287.28,15096.0,Low Stock
+33,19,OFF-007,Toner Cartridge,Office Supplies,2,WH-Rotterdam,Rotterdam,398,65,591,2026-10-26,30.82,74.0,12266.36,29452.0,Healthy
+69,44,ACC-006,Travel Backpack,Accessories,4,WH-Atlanta,Atlanta,333,82,583,2026-10-31,40.88,79.0,13613.04,26307.0,Healthy
+68,44,ACC-006,Travel Backpack,Accessories,1,WH-Casablanca,Casablanca,494,145,1180,2026-11-01,40.88,79.0,20194.72,39026.0,Healthy
+12,7,ELC-007,USB-C Docking Station,Electronics,1,WH-Casablanca,Casablanca,57,14,118,2026-10-22,83.51,179.0,4760.07,10203.0,Healthy
+11,7,ELC-007,USB-C Docking Station,Electronics,2,WH-Rotterdam,Rotterdam,131,28,218,2026-10-25,83.51,179.0,10939.81,23449.0,Healthy
+64,42,ACC-004,Webcam 1080p,Accessories,3,WH-Dubai,Dubai,1039,224,1638,2026-10-24,32.01,69.0,33258.39,71691.0,Healthy
+65,42,ACC-004,Webcam 1080p,Accessories,5,WH-Singapore,Singapore,409,144,996,2026-11-27,32.01,69.0,13092.09,28221.0,Healthy
+31,18,OFF-006,Whiteboard Marker Set,Office Supplies,4,WH-Atlanta,Atlanta,376,102,889,2026-10-19,4.87,9.5,1831.12,3572.0,Healthy
+30,18,OFF-006,Whiteboard Marker Set,Office Supplies,3,WH-Dubai,Dubai,1315,244,1888,2026-11-14,4.87,9.5,6404.05,12492.5,Healthy
+4,2,ELC-002,Wireless Keyboard,Electronics,1,WH-Casablanca,Casablanca,132,32,204,2026-11-07,26.45,59.0,3491.4,7788.0,Healthy
+3,2,ELC-002,Wireless Keyboard,Electronics,2,WH-Rotterdam,Rotterdam,226,39,350,2026-10-27,26.45,59.0,5977.7,13334.0,Healthy
+59,39,ACC-001,Wireless Presenter,Accessories,4,WH-Atlanta,Atlanta,344,102,857,2026-11-01,18.49,45.0,6360.56,15480.0,Healthy
+58,39,ACC-001,Wireless Presenter,Accessories,3,WH-Dubai,Dubai,705,196,1486,2026-10-20,18.49,45.0,13035.45,31725.0,Healthy

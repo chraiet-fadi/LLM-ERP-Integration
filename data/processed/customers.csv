@@ -1,0 +1,73 @@
+id,name,industry,region,country,email,phone,credit_limit,created_at,order_count,valid_orders
+11,Al Noor Group,Retail,Africa,Morocco,procurement@alnoorgroup.example,+1-555-429-9706,250000.0,2020-04-15 09:00:00.000000,97,92.0
+21,Al Noor Logistics,Construction,Middle East,Jordan,procurement@alnoorlogistics.example,+1-555-688-5239,100000.0,2022-07-15 09:00:00.000000,173,162.0
+3,Al Noor Solutions,Construction,Africa,Kenya,procurement@alnoorsolutions.example,+1-555-745-8073,50000.0,2020-02-15 09:00:00.000000,314,298.0
+51,Al Noor Trading LLC,Construction,Asia-Pacific,Japan,procurement@alnoortradingllc.example,+1-555-108-9064,50000.0,2020-02-15 09:00:00.000000,169,160.0
+66,Atlas Holdings,Education,North America,United States,procurement@atlasholdings.example,+1-555-430-6393,50000.0,2021-11-15 09:00:00.000000,136,132.0
+8,Atlas Logistics,Retail,Europe,France,procurement@atlaslogistics.example,+1-555-161-9735,75000.0,2020-11-15 09:00:00.000000,318,300.0
+39,Atlas Solutions,Education,North America,United States,procurement@atlassolutions.example,+1-555-516-8708,25000.0,2018-10-15 09:00:00.000000,151,140.0
+16,Atlas Systems,Healthcare,Africa,Kenya,procurement@atlassystems.example,+1-555-856-4486,250000.0,2022-04-15 09:00:00.000000,212,196.0
+6,Atlas Technologies,Energy,North America,Canada,procurement@atlastechnologies.example,+1-555-182-5990,150000.0,2022-01-15 09:00:00.000000,222,212.0
+65,BlueWave Group,Logistics,North America,United States,procurement@bluewavegroup.example,+1-555-160-8479,75000.0,2022-02-15 09:00:00.000000,95,90.0
+53,BlueWave Trading LLC,Retail,North America,Canada,procurement@bluewavetradingllc.example,+1-555-319-6934,25000.0,2021-09-15 09:00:00.000000,141,138.0
+13,Cedar Holdings,Manufacturing,North America,United States,procurement@cedarholdings.example,+1-555-717-5280,75000.0,2019-03-15 09:00:00.000000,231,221.0
+60,Delta Holdings,Logistics,Asia-Pacific,Vietnam,procurement@deltaholdings.example,+1-555-236-9024,150000.0,2018-09-15 09:00:00.000000,179,169.0
+27,Delta Logistics,Logistics,Europe,France,procurement@deltalogistics.example,+1-555-554-8054,100000.0,2022-08-15 09:00:00.000000,159,150.0
+18,Delta Technologies,Energy,North America,United States,procurement@deltatechnologies.example,+1-555-816-8081,100000.0,2021-08-15 09:00:00.000000,242,236.0
+35,Delta Trading LLC,Logistics,North America,Canada,procurement@deltatradingllc.example,+1-555-787-9721,100000.0,2019-10-15 09:00:00.000000,268,250.0
+62,Emerald Group,Professional Services,Europe,Italy,procurement@emeraldgroup.example,+1-555-119-7947,75000.0,2019-08-15 09:00:00.000000,222,210.0
+2,Emerald Solutions,Logistics,Middle East,Saudi Arabia,procurement@emeraldsolutions.example,+1-555-281-1847,150000.0,2020-12-15 09:00:00.000000,113,105.0
+20,Emerald Technologies,Construction,Europe,Italy,procurement@emeraldtechnologies.example,+1-555-133-2258,75000.0,2019-02-15 09:00:00.000000,283,268.0
+22,Falcon Logistics,Manufacturing,Africa,Tunisia,procurement@falconlogistics.example,+1-555-616-6711,250000.0,2020-07-15 09:00:00.000000,283,265.0
+36,Falcon Technologies,Construction,Middle East,Qatar,procurement@falcontechnologies.example,+1-555-809-5043,250000.0,2021-04-15 09:00:00.000000,313,299.0
+50,Global Logistics,Education,Europe,France,procurement@globallogistics.example,+1-555-863-4949,50000.0,2019-01-15 09:00:00.000000,117,110.0
+40,Global Technologies,Hospitality,Middle East,United Arab Emirates,procurement@globaltechnologies.example,+1-555-696-4888,100000.0,2019-08-15 09:00:00.000000,271,255.0
+70,Horizon Industries,Education,Middle East,United Arab Emirates,procurement@horizonindustries.example,+1-555-971-2096,50000.0,2019-07-15 09:00:00.000000,188,177.0
+10,Horizon Logistics,Hospitality,North America,United States,procurement@horizonlogistics.example,+1-555-591-2388,50000.0,2021-09-15 09:00:00.000000,309,292.0
+32,Horizon Solutions,Energy,Europe,Spain,procurement@horizonsolutions.example,+1-555-314-3713,50000.0,2021-08-15 09:00:00.000000,189,180.0
+25,Horizon Trading LLC,Technology,Asia-Pacific,Australia,procurement@horizontradingllc.example,+1-555-131-3105,50000.0,2022-01-15 09:00:00.000000,311,294.0
+7,Ironbridge Holdings,Retail,Asia-Pacific,India,procurement@ironbridgeholdings.example,+1-555-348-6684,50000.0,2018-10-15 09:00:00.000000,266,252.0
+26,Ironbridge Industries,Healthcare,North America,Canada,procurement@ironbridgeindustries.example,+1-555-924-3642,100000.0,2020-08-15 09:00:00.000000,275,265.0
+24,Ironbridge Systems,Education,Europe,Spain,procurement@ironbridgesystems.example,+1-555-983-2931,25000.0,2019-05-15 09:00:00.000000,99,95.0
+54,Ironbridge Technologies,Hospitality,Africa,Nigeria,procurement@ironbridgetechnologies.example,+1-555-388-1969,150000.0,2021-11-15 09:00:00.000000,90,87.0
+41,Juniper Technologies,Professional Services,Middle East,Bahrain,procurement@junipertechnologies.example,+1-555-185-6847,50000.0,2021-02-15 09:00:00.000000,297,290.0
+71,Juniper Trading LLC,Healthcare,Middle East,Qatar,procurement@junipertradingllc.example,+1-555-788-6229,250000.0,2020-03-15 09:00:00.000000,97,97.0
+49,Keystone Solutions,Education,Europe,United Kingdom,procurement@keystonesolutions.example,+1-555-826-3402,75000.0,2022-04-15 09:00:00.000000,302,293.0
+48,Lumina Group,Hospitality,Europe,Spain,procurement@luminagroup.example,+1-555-496-9439,150000.0,2018-07-15 09:00:00.000000,136,128.0
+72,Lumina Holdings,Professional Services,Africa,Nigeria,procurement@luminaholdings.example,+1-555-122-7437,250000.0,2018-09-15 09:00:00.000000,199,184.0
+23,Lumina Logistics,Retail,Europe,Italy,procurement@luminalogistics.example,+1-555-814-3735,25000.0,2021-01-15 09:00:00.000000,84,79.0
+44,Lumina Technologies,Retail,Middle East,Bahrain,procurement@luminatechnologies.example,+1-555-813-2535,250000.0,2019-12-15 09:00:00.000000,234,222.0
+64,Meridian Logistics,Retail,North America,Canada,procurement@meridianlogistics.example,+1-555-104-9430,25000.0,2022-03-15 09:00:00.000000,301,280.0
+46,Meridian Systems,Hospitality,North America,United States,procurement@meridiansystems.example,+1-555-236-9626,150000.0,2020-06-15 09:00:00.000000,282,263.0
+61,Meridian Trading LLC,Professional Services,Asia-Pacific,Vietnam,procurement@meridiantradingllc.example,+1-555-300-9040,25000.0,2018-07-15 09:00:00.000000,163,159.0
+30,Northstar Group,Manufacturing,Europe,United Kingdom,procurement@northstargroup.example,+1-555-744-2451,25000.0,2022-07-15 09:00:00.000000,308,288.0
+43,Northstar Industries,Healthcare,Europe,Sweden,procurement@northstarindustries.example,+1-555-693-2300,25000.0,2021-02-15 09:00:00.000000,107,106.0
+28,Orbit Group,Retail,Europe,France,procurement@orbitgroup.example,+1-555-475-8325,100000.0,2019-03-15 09:00:00.000000,254,245.0
+42,Orbit Logistics,Professional Services,Europe,Germany,procurement@orbitlogistics.example,+1-555-807-1374,25000.0,2018-06-15 09:00:00.000000,121,115.0
+63,Orbit Solutions,Retail,Europe,Italy,procurement@orbitsolutions.example,+1-555-896-1850,50000.0,2021-09-15 09:00:00.000000,285,271.0
+33,Orbit Technologies,Construction,Europe,Sweden,procurement@orbittechnologies.example,+1-555-962-1788,25000.0,2019-02-15 09:00:00.000000,165,159.0
+9,Orbit Trading LLC,Hospitality,Africa,Morocco,procurement@orbittradingllc.example,+1-555-783-2751,150000.0,2019-06-15 09:00:00.000000,165,155.0
+19,Pioneer Group,Retail,Middle East,Saudi Arabia,procurement@pioneergroup.example,+1-555-349-8025,25000.0,2020-06-15 09:00:00.000000,322,305.0
+55,Pioneer Solutions,Retail,North America,United States,procurement@pioneersolutions.example,+1-555-312-1336,150000.0,2018-07-15 09:00:00.000000,99,97.0
+29,Pioneer Trading LLC,Manufacturing,North America,United States,procurement@pioneertradingllc.example,+1-555-195-1810,250000.0,2021-09-15 09:00:00.000000,223,213.0
+59,Quantum Holdings,Energy,North America,United States,procurement@quantumholdings.example,+1-555-579-1404,150000.0,2019-06-15 09:00:00.000000,255,242.0
+47,Quantum Solutions,Hospitality,Africa,Morocco,procurement@quantumsolutions.example,+1-555-158-1744,25000.0,2019-06-15 09:00:00.000000,163,154.0
+38,Quantum Technologies,Technology,North America,Canada,procurement@quantumtechnologies.example,+1-555-748-3753,25000.0,2022-07-15 09:00:00.000000,130,126.0
+68,Quantum Trading LLC,Manufacturing,Asia-Pacific,Japan,procurement@quantumtradingllc.example,+1-555-548-5506,25000.0,2020-02-15 09:00:00.000000,161,152.0
+34,Redwood Group,Construction,Asia-Pacific,Australia,procurement@redwoodgroup.example,+1-555-429-9176,25000.0,2020-09-15 09:00:00.000000,208,196.0
+17,Summit Group,Hospitality,Middle East,Bahrain,procurement@summitgroup.example,+1-555-672-2257,100000.0,2022-03-15 09:00:00.000000,342,323.0
+56,Summit Systems,Professional Services,Europe,France,procurement@summitsystems.example,+1-555-378-8467,75000.0,2020-10-15 09:00:00.000000,142,137.0
+31,Summit Technologies,Healthcare,North America,United States,procurement@summittechnologies.example,+1-555-547-7266,100000.0,2020-06-15 09:00:00.000000,236,224.0
+4,Summit Trading LLC,Technology,Europe,United Kingdom,procurement@summittradingllc.example,+1-555-549-4336,250000.0,2018-12-15 09:00:00.000000,181,175.0
+14,Titan Industries,Professional Services,Middle East,United Arab Emirates,procurement@titanindustries.example,+1-555-945-4933,50000.0,2018-10-15 09:00:00.000000,124,116.0
+15,Titan Logistics,Energy,Middle East,Qatar,procurement@titanlogistics.example,+1-555-187-3810,50000.0,2021-10-15 09:00:00.000000,125,115.0
+5,Titan Systems,Construction,Middle East,Qatar,procurement@titansystems.example,+1-555-461-8404,250000.0,2020-06-15 09:00:00.000000,178,168.0
+67,Unified Group,Professional Services,North America,Canada,procurement@unifiedgroup.example,+1-555-352-3792,100000.0,2022-10-15 09:00:00.000000,148,143.0
+69,Unified Technologies,Logistics,North America,Canada,procurement@unifiedtechnologies.example,+1-555-256-3066,25000.0,2019-02-15 09:00:00.000000,222,208.0
+1,Unified Trading LLC,Energy,Africa,Egypt,procurement@unifiedtradingllc.example,+1-555-688-4949,150000.0,2020-11-15 09:00:00.000000,131,126.0
+12,Vertex Logistics,Manufacturing,Europe,Italy,procurement@vertexlogistics.example,+1-555-168-5225,50000.0,2021-03-15 09:00:00.000000,242,231.0
+37,Westfield Group,Healthcare,North America,Canada,procurement@westfieldgroup.example,+1-555-501-9122,50000.0,2018-06-15 09:00:00.000000,227,219.0
+52,Westfield Industries,Logistics,Europe,Italy,procurement@westfieldindustries.example,+1-555-383-1977,100000.0,2021-09-15 09:00:00.000000,154,146.0
+57,Westfield Solutions,Education,Europe,France,procurement@westfieldsolutions.example,+1-555-282-9575,25000.0,2021-04-15 09:00:00.000000,96,88.0
+58,Westfield Systems,Education,Europe,France,procurement@westfieldsystems.example,+1-555-914-3303,75000.0,2022-12-15 09:00:00.000000,241,222.0
+45,Westfield Technologies,Construction,Middle East,Saudi Arabia,procurement@westfieldtechnologies.example,+1-555-501-4121,25000.0,2021-08-15 09:00:00.000000,122,113.0

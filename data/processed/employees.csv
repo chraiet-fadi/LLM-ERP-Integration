@@ -1,0 +1,65 @@
+id,employee_code,full_name,email,department_id,department_name,position,hire_date,salary,status,gender,manager_id,phone
+44,EMP-0044,Adam Idrissi,adam.idrissi@nexuserp.example,6,Procurement,Category Manager,2024-09-22,77000.0,Active,Male,43.0,+1-555-495-4751
+48,EMP-0048,Amina Patel,amina.patel@nexuserp.example,6,Procurement,Supplier Quality Analyst,2026-03-01,53000.0,Terminated,Male,43.0,+1-555-431-1983
+53,EMP-0053,Anas Haddad,anas.haddad@nexuserp.example,7,Marketing,Digital Marketing Specialist,2019-05-04,80000.0,Active,Male,49.0,+1-555-347-7113
+21,EMP-0021,Anas Mansour,anas.mansour@nexuserp.example,3,Human Resources,HR Director,2015-02-12,65000.0,Active,Male,,+1-555-640-3853
+2,EMP-0002,Anas Naciri,anas.naciri@nexuserp.example,1,Sales,Sales Representative,2021-10-10,51000.0,Active,Female,1.0,+1-555-964-2329
+17,EMP-0017,Anas Tanaka,anas.tanaka@nexuserp.example,2,Finance,Senior Accountant,2023-07-22,89500.0,Active,Male,14.0,+1-555-501-2306
+38,EMP-0038,Aya Martin,aya.martin@nexuserp.example,5,IT,Data Engineer,2026-06-10,107500.0,Active,Male,36.0,+1-555-553-2081
+36,EMP-0036,Aya Wright,aya.wright@nexuserp.example,5,IT,IT Manager,2018-11-18,124000.0,Active,Male,,+1-555-814-7865
+39,EMP-0039,Bilal Petrov,bilal.petrov@nexuserp.example,5,IT,IT Support Specialist,2021-07-14,77000.0,Active,Female,36.0,+1-555-119-4586
+5,EMP-0005,Chloe Lahlou,chloe.lahlou@nexuserp.example,1,Sales,Sales Analyst,2017-11-24,44500.0,Active,Female,1.0,+1-555-672-1291
+42,EMP-0042,Clara Berrada,clara.berrada@nexuserp.example,5,IT,Data Engineer,2019-08-20,87500.0,Active,Female,36.0,+1-555-982-9861
+60,EMP-0060,Clara Tazi,clara.tazi@nexuserp.example,8,Customer Support,Technical Support Agent,2024-08-18,37000.0,Terminated,Female,55.0,+1-555-369-3902
+58,EMP-0058,Daniel Ali,daniel.ali@nexuserp.example,8,Customer Support,Technical Support Agent,2020-06-12,59000.0,On Leave,Male,55.0,+1-555-552-5867
+45,EMP-0045,Daniel Haddad,daniel.haddad@nexuserp.example,6,Procurement,Category Manager,2025-10-20,83500.0,On Leave,Male,43.0,+1-555-104-2114
+4,EMP-0004,Daniel Okafor,daniel.okafor@nexuserp.example,1,Sales,Sales Representative,2021-02-11,90500.0,Active,Male,1.0,+1-555-860-9559
+6,EMP-0006,Elena Schmidt,elena.schmidt@nexuserp.example,1,Sales,Sales Representative,2020-02-13,76500.0,Active,Male,1.0,+1-555-970-5126
+63,EMP-0063,Ethan Chraibi,ethan.chraibi@nexuserp.example,8,Customer Support,Technical Support Agent,2024-03-05,33500.0,Active,Female,55.0,+1-555-605-3870
+41,EMP-0041,Ethan Garcia,ethan.garcia@nexuserp.example,5,IT,Systems Administrator,2022-06-09,79500.0,Active,Male,36.0,+1-555-473-3501
+29,EMP-0029,Ethan Novak,ethan.novak@nexuserp.example,4,Operations,Warehouse Associate,2020-02-14,82000.0,Active,Female,26.0,+1-555-428-5045
+61,EMP-0061,Fatima Alaoui,fatima.alaoui@nexuserp.example,8,Customer Support,Customer Support Specialist,2018-11-01,48000.0,Active,Female,55.0,+1-555-354-6264
+31,EMP-0031,Hannah Petrov,hannah.petrov@nexuserp.example,4,Operations,Operations Analyst,2020-03-21,37500.0,Active,Female,26.0,+1-555-572-4759
+9,EMP-0009,Hassan Idrissi,hassan.idrissi@nexuserp.example,1,Sales,Regional Sales Manager,2020-02-19,43500.0,Active,Male,1.0,+1-555-906-5079
+40,EMP-0040,Hassan Silva,hassan.silva@nexuserp.example,5,IT,Software Engineer,2024-03-01,55500.0,Active,Male,36.0,+1-555-404-6471
+7,EMP-0007,Imane Kowalski,imane.kowalski@nexuserp.example,1,Sales,Sales Representative,2016-04-14,72500.0,Active,Female,1.0,+1-555-925-4517
+1,EMP-0001,Imane Saleh,imane.saleh@nexuserp.example,1,Sales,Head of Sales,2019-10-06,78500.0,Active,Male,,+1-555-703-8353
+51,EMP-0051,James Bennani,james.bennani@nexuserp.example,7,Marketing,Marketing Analyst,2017-09-15,64000.0,Active,Male,49.0,+1-555-126-6494
+50,EMP-0050,James Schmidt,james.schmidt@nexuserp.example,7,Marketing,Product Marketing Manager,2025-11-07,86500.0,Active,Male,49.0,+1-555-498-1040
+32,EMP-0032,Karim El Amrani,karim.el.amrani@nexuserp.example,4,Operations,Warehouse Supervisor,2025-03-23,73000.0,Active,Male,26.0,+1-555-552-5033
+49,EMP-0049,Leila Haddad,leila.haddad@nexuserp.example,7,Marketing,Marketing Manager,2019-09-21,112500.0,Active,Female,,+1-555-741-7658
+46,EMP-0046,Liam Muller,liam.muller@nexuserp.example,6,Procurement,Category Manager,2019-10-27,97500.0,Active,Male,43.0,+1-555-540-3927
+34,EMP-0034,Liam Saleh,liam.saleh@nexuserp.example,4,Operations,Logistics Coordinator,2017-03-25,32500.0,Active,Female,26.0,+1-555-273-3628
+3,EMP-0003,Lucas Okafor,lucas.okafor@nexuserp.example,1,Sales,Account Executive,2025-05-04,70000.0,Active,Female,1.0,+1-555-755-4246
+56,EMP-0056,Lucas Tazi,lucas.tazi@nexuserp.example,8,Customer Support,Technical Support Agent,2020-01-11,55500.0,Active,Male,55.0,+1-555-409-2209
+59,EMP-0059,Mariam Berrada,mariam.berrada@nexuserp.example,8,Customer Support,Technical Support Agent,2018-11-11,41500.0,Active,Female,55.0,+1-555-311-3753
+47,EMP-0047,Martin Bennani,martin.bennani@nexuserp.example,6,Procurement,Category Manager,2022-01-22,51000.0,Active,Male,43.0,+1-555-585-8217
+54,EMP-0054,Martin Mansour,martin.mansour@nexuserp.example,7,Marketing,Digital Marketing Specialist,2016-06-20,87000.0,Active,Female,49.0,+1-555-673-3666
+62,EMP-0062,Nadia Bennani,nadia.bennani@nexuserp.example,8,Customer Support,Customer Success Manager,2021-11-13,68500.0,Active,Female,55.0,+1-555-329-8330
+28,EMP-0028,Nadia Naciri,nadia.naciri@nexuserp.example,4,Operations,Warehouse Supervisor,2021-06-23,70000.0,On Leave,Female,26.0,+1-555-737-2382
+20,EMP-0020,Nadia Okafor,nadia.okafor@nexuserp.example,2,Finance,Accounts Payable Specialist,2016-04-17,77500.0,Active,Female,14.0,+1-555-484-9742
+11,EMP-0011,Noah Martin,noah.martin@nexuserp.example,1,Sales,Sales Representative,2021-08-27,52500.0,Active,Male,1.0,+1-555-820-3203
+26,EMP-0026,Olivia Andersson,olivia.andersson@nexuserp.example,4,Operations,Operations Manager,2015-07-23,69500.0,Active,Male,,+1-555-150-1648
+23,EMP-0023,Olivia Muller,olivia.muller@nexuserp.example,3,Human Resources,Payroll Specialist,2019-07-18,64500.0,Active,Male,21.0,+1-555-321-8086
+27,EMP-0027,Omar Dubois,omar.dubois@nexuserp.example,4,Operations,Inventory Controller,2023-04-16,44500.0,Active,Female,26.0,+1-555-400-1598
+19,EMP-0019,Rachid Rossi,rachid.rossi@nexuserp.example,2,Finance,Controller,2017-09-11,74000.0,Active,Female,14.0,+1-555-975-2206
+22,EMP-0022,Rachid Saleh,rachid.saleh@nexuserp.example,3,Human Resources,HR Business Partner,2018-06-13,48500.0,Active,Male,21.0,+1-555-526-4157
+52,EMP-0052,Rachid Smith,rachid.smith@nexuserp.example,7,Marketing,Marketing Analyst,2020-05-24,60500.0,Active,Female,49.0,+1-555-911-3690
+10,EMP-0010,Rania Hassan,rania.hassan@nexuserp.example,1,Sales,Regional Sales Manager,2023-01-25,75500.0,Active,Female,1.0,+1-555-104-1048
+18,EMP-0018,Rania Kowalski,rania.kowalski@nexuserp.example,2,Finance,Accounts Payable Specialist,2024-07-15,83000.0,Active,Male,14.0,+1-555-729-2421
+25,EMP-0025,Rania Novak,rania.novak@nexuserp.example,3,Human Resources,Recruiter,2026-09-23,64000.0,Active,Female,21.0,+1-555-552-3213
+14,EMP-0014,Salma Brown,salma.brown@nexuserp.example,2,Finance,Finance Manager,2013-11-13,105500.0,Active,Male,,+1-555-239-1141
+64,EMP-0064,Salma Muller,salma.muller@nexuserp.example,8,Customer Support,Technical Support Agent,2022-12-12,33500.0,Active,Male,55.0,+1-555-764-1926
+35,EMP-0035,Samir Chraibi,samir.chraibi@nexuserp.example,4,Operations,Operations Analyst,2022-08-20,34500.0,Active,Male,26.0,+1-555-543-8564
+30,EMP-0030,Samir Okafor,samir.okafor@nexuserp.example,4,Operations,Warehouse Associate,2021-10-19,63500.0,Active,Female,26.0,+1-555-932-6767
+24,EMP-0024,Samir Silva,samir.silva@nexuserp.example,3,Human Resources,Payroll Specialist,2017-06-15,54000.0,Active,Female,21.0,+1-555-662-8273
+13,EMP-0013,Sara Mensah,sara.mensah@nexuserp.example,1,Sales,Account Executive,2016-02-04,65500.0,Active,Male,1.0,+1-555-592-6669
+57,EMP-0057,Sara Muller,sara.muller@nexuserp.example,8,Customer Support,Technical Support Agent,2016-01-10,30500.0,Terminated,Male,55.0,+1-555-281-9667
+12,EMP-0012,Sofia Lahlou,sofia.lahlou@nexuserp.example,1,Sales,Sales Analyst,2026-01-04,77000.0,On Leave,Male,1.0,+1-555-794-5018
+15,EMP-0015,Sofia Mensah,sofia.mensah@nexuserp.example,2,Finance,Senior Accountant,2017-07-27,81000.0,Active,Female,14.0,+1-555-163-6546
+55,EMP-0055,Thomas Chraibi,thomas.chraibi@nexuserp.example,8,Customer Support,Support Team Lead,2018-05-15,67000.0,Active,Male,,+1-555-223-8700
+37,EMP-0037,Victor Silva,victor.silva@nexuserp.example,5,IT,Data Engineer,2021-05-21,73500.0,Active,Male,36.0,+1-555-585-3979
+16,EMP-0016,Yassine Mensah,yassine.mensah@nexuserp.example,2,Finance,Senior Accountant,2017-11-13,57000.0,Active,Male,14.0,+1-555-737-7931
+8,EMP-0008,Youssef Brown,youssef.brown@nexuserp.example,1,Sales,Sales Analyst,2025-10-23,47000.0,Active,Male,1.0,+1-555-121-6990
+43,EMP-0043,Zineb Ali,zineb.ali@nexuserp.example,6,Procurement,Procurement Manager,2018-08-25,106000.0,Active,Female,,+1-555-660-8037
+33,EMP-0033,Zineb Johnson,zineb.johnson@nexuserp.example,4,Operations,Warehouse Associate,2018-01-23,51500.0,Active,Male,26.0,+1-555-779-9269

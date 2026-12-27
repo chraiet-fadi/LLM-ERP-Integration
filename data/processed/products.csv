@@ -1,0 +1,55 @@
+id,sku,name,category,unit_cost,unit_price,margin_pct,supplier_id,supplier_name,is_active,created_at
+41,ACC-003,Cable Management Kit,Accessories,10.14,21.0,51.71,14,TravelTech Essentials,1,2023-01-01 08:00:00.000000
+46,ACC-008,HDMI Cable 2m,Accessories,12.32,14.0,12.0,13,PixelGear Accessories,1,2023-01-01 08:00:00.000000
+40,ACC-002,Laptop Stand Aluminium,Accessories,26.49,55.0,51.84,13,PixelGear Accessories,1,2023-01-01 08:00:00.000000
+45,ACC-007,Screen Cleaning Kit,Accessories,6.29,12.0,47.58,15,LinkPro Cables,1,2023-01-01 08:00:00.000000
+43,ACC-005,Surge Protector 6-Outlet,Accessories,13.75,29.0,52.59,13,PixelGear Accessories,1,2023-01-01 08:00:00.000000
+44,ACC-006,Travel Backpack,Accessories,40.88,79.0,48.25,14,TravelTech Essentials,1,2023-01-01 08:00:00.000000
+42,ACC-004,Webcam 1080p,Accessories,32.01,69.0,53.61,15,LinkPro Cables,1,2023-01-01 08:00:00.000000
+39,ACC-001,Wireless Presenter,Accessories,18.49,45.0,58.91,15,LinkPro Cables,1,2023-01-01 08:00:00.000000
+1,ELC-001,"4K Monitor 27""",Electronics,188.31,429.0,56.1,1,NovaTech Components,1,2023-01-01 08:00:00.000000
+11,ELC-011,Barcode Scanner,Electronics,44.27,89.0,50.26,2,Pacific Micro Systems,1,2023-01-01 08:00:00.000000
+8,ELC-008,Conference Camera,Electronics,153.25,349.0,56.09,2,Pacific Micro Systems,1,2023-01-01 08:00:00.000000
+3,ELC-003,Ergonomic Mouse,Electronics,19.63,39.0,49.67,3,Atlas Digital Supply,1,2023-01-01 08:00:00.000000
+5,ELC-005,Laser Printer,Electronics,175.7,319.0,44.92,2,Pacific Micro Systems,1,2023-01-01 08:00:00.000000
+4,ELC-004,Network Switch 24-Port,Electronics,125.26,289.0,56.66,1,NovaTech Components,1,2023-01-01 08:00:00.000000
+9,ELC-009,Noise-Cancelling Headset,Electronics,70.98,149.0,52.36,3,Atlas Digital Supply,1,2023-01-01 08:00:00.000000
+6,ELC-006,Portable SSD 1TB,Electronics,70.3,129.0,45.5,3,Atlas Digital Supply,1,2023-01-01 08:00:00.000000
+12,ELC-012,"Rugged Tablet 10""",Electronics,288.11,549.0,47.52,3,Atlas Digital Supply,1,2023-01-01 08:00:00.000000
+10,ELC-010,Smart Label Printer,Electronics,116.67,219.0,46.73,1,NovaTech Components,1,2023-01-01 08:00:00.000000
+7,ELC-007,USB-C Docking Station,Electronics,83.51,179.0,53.35,1,NovaTech Components,1,2023-01-01 08:00:00.000000
+2,ELC-002,Wireless Keyboard,Electronics,26.45,59.0,55.17,2,Pacific Micro Systems,1,2023-01-01 08:00:00.000000
+27,FUR-005,Bookshelf 5-Tier,Furniture,103.66,189.0,45.15,9,UrbanFit Contract,1,2023-01-01 08:00:00.000000
+26,FUR-004,Conference Table 8-Seat,Furniture,509.82,1290.0,60.48,8,CedarCraft Interiors,1,2023-01-01 08:00:00.000000
+23,FUR-001,Ergonomic Office Chair,Furniture,190.84,389.0,50.94,8,CedarCraft Interiors,1,2023-01-01 08:00:00.000000
+25,FUR-003,Filing Cabinet 3-Drawer,Furniture,116.93,229.0,48.94,7,NordicWorks Furniture,1,2023-01-01 08:00:00.000000
+30,FUR-008,Locker Unit 6-Door,Furniture,251.07,479.0,47.58,9,UrbanFit Contract,1,2023-01-01 08:00:00.000000
+28,FUR-006,Monitor Arm Dual,Furniture,48.16,119.0,59.53,7,NordicWorks Furniture,1,2023-01-01 08:00:00.000000
+29,FUR-007,Reception Sofa,Furniture,469.16,849.0,44.74,8,CedarCraft Interiors,1,2023-01-01 08:00:00.000000
+24,FUR-002,Standing Desk 140cm,Furniture,237.87,599.0,60.29,9,UrbanFit Contract,1,2023-01-01 08:00:00.000000
+51,IND-005,Conveyor Belt Roll,Industrial,164.44,410.0,59.89,18,Mekanika Parts,1,2023-01-01 08:00:00.000000
+47,IND-001,Hydraulic Valve,Industrial,112.46,240.0,53.14,17,SteelCore Manufacturing,1,2023-01-01 08:00:00.000000
+49,IND-003,Industrial Sensor,Industrial,73.93,135.0,45.24,16,IronWorks Industrial,1,2023-01-01 08:00:00.000000
+52,IND-006,Pneumatic Cylinder,Industrial,69.26,175.0,60.42,16,IronWorks Industrial,1,2023-01-01 08:00:00.000000
+53,IND-007,Power Supply 24V,Industrial,47.35,95.0,50.16,17,SteelCore Manufacturing,1,2023-01-01 08:00:00.000000
+50,IND-004,Safety Helmet,Industrial,12.85,32.0,59.84,17,SteelCore Manufacturing,1,2023-01-01 08:00:00.000000
+48,IND-002,Steel Bearing Set,Industrial,41.47,85.0,51.21,18,Mekanika Parts,1,2023-01-01 08:00:00.000000
+54,IND-008,Thermal Insulation Sheet,Industrial,26.41,58.0,54.47,18,Mekanika Parts,1,2023-01-01 08:00:00.000000
+13,OFF-001,A4 Copy Paper (500),Office Supplies,5.72,6.5,12.0,4,GreenLeaf Paper Co.,1,2023-01-01 08:00:00.000000
+22,OFF-010,Desk Organizer,Office Supplies,9.69,24.0,59.63,4,GreenLeaf Paper Co.,1,2023-01-01 08:00:00.000000
+17,OFF-005,Document Folder Set,Office Supplies,3.41,7.9,56.84,5,OfficePro Wholesale,1,2023-01-01 08:00:00.000000
+14,OFF-002,Gel Pen Pack,Office Supplies,3.7,4.2,11.9,5,OfficePro Wholesale,1,2023-01-01 08:00:00.000000
+15,OFF-003,Heavy-Duty Stapler,Office Supplies,8.57,18.0,52.39,6,EuroOffice Supplies,1,2023-01-01 08:00:00.000000
+20,OFF-008,Ink Cartridge Set,Office Supplies,24.24,48.0,49.5,5,OfficePro Wholesale,1,2023-01-01 08:00:00.000000
+21,OFF-009,Shipping Labels Roll,Office Supplies,6.42,12.0,46.5,6,EuroOffice Supplies,1,2023-01-01 08:00:00.000000
+16,OFF-004,Sticky Notes Cube,Office Supplies,1.73,3.5,50.57,4,GreenLeaf Paper Co.,1,2023-01-01 08:00:00.000000
+19,OFF-007,Toner Cartridge,Office Supplies,30.82,74.0,58.35,4,GreenLeaf Paper Co.,1,2023-01-01 08:00:00.000000
+18,OFF-006,Whiteboard Marker Set,Office Supplies,4.87,9.5,48.74,6,EuroOffice Supplies,1,2023-01-01 08:00:00.000000
+32,SFT-002,Analytics Add-on,Software,234.39,450.0,47.91,11,CodeNest Systems,1,2023-01-01 08:00:00.000000
+38,SFT-008,BI Dashboard License,Software,255.27,520.0,50.91,11,CodeNest Systems,1,2023-01-01 08:00:00.000000
+35,SFT-005,CRM Integration Pack,Software,148.96,350.0,57.44,11,CodeNest Systems,1,2023-01-01 08:00:00.000000
+36,SFT-006,Cloud Backup 1TB,Software,87.52,180.0,51.38,12,SecureLayer Labs,1,2023-01-01 08:00:00.000000
+31,SFT-001,ERP Core License,Software,584.24,1200.0,51.31,10,CloudBridge Software,1,2023-01-01 08:00:00.000000
+33,SFT-003,HR Payroll Module,Software,198.79,380.0,47.69,12,SecureLayer Labs,1,2023-01-01 08:00:00.000000
+34,SFT-004,Inventory Scanner App,Software,121.06,220.0,44.97,10,CloudBridge Software,1,2023-01-01 08:00:00.000000
+37,SFT-007,Security Suite Annual,Software,103.25,260.0,60.29,10,CloudBridge Software,1,2023-01-01 08:00:00.000000

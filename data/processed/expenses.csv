@@ -1,0 +1,569 @@
+id,expense_date,category,description,amount,department_id,department_name,vendor
+557,2026-11-25,Payroll,Payroll and benefits - November 2026,420995.76,3,Human Resources,Internal Payroll
+568,2026-11-15,Insurance,Insurance - November 2026,2279.06,2,Finance,Guardian Insurance
+567,2026-11-15,Office Supplies,Office Supplies - November 2026,1562.8,4,Operations,OfficePro Wholesale
+566,2026-11-15,Training,Training - November 2026,1804.82,3,Human Resources,SkillForge Academy
+565,2026-11-15,Maintenance,Maintenance - November 2026,2792.94,4,Operations,FixIt Facilities
+564,2026-11-15,Professional Services,Professional Services - November 2026,5238.4,2,Finance,Meridian Consulting Group
+563,2026-11-15,Travel,Travel - November 2026,3583.1,1,Sales,Global Travel Desk
+562,2026-11-15,Logistics,Logistics - November 2026,13534.24,4,Operations,Atlas Freight
+561,2026-11-15,Software & Licenses,Software & Licenses - November 2026,7457.44,5,IT,CloudBridge Software
+560,2026-11-15,Marketing,Marketing - November 2026,25741.28,7,Marketing,BrightWave Media
+559,2026-11-15,Utilities,Utilities - November 2026,3265.37,4,Operations,Metro Utilities
+558,2026-11-15,Rent & Facilities,Rent & Facilities - November 2026,16100.31,4,Operations,Skyline Properties
+545,2026-10-25,Payroll,Payroll and benefits - October 2026,427654.92,3,Human Resources,Internal Payroll
+556,2026-10-15,Insurance,Insurance - October 2026,2302.77,2,Finance,Guardian Insurance
+555,2026-10-15,Office Supplies,Office Supplies - October 2026,1405.22,4,Operations,OfficePro Wholesale
+554,2026-10-15,Training,Training - October 2026,2083.3,3,Human Resources,SkillForge Academy
+553,2026-10-15,Maintenance,Maintenance - October 2026,2609.47,4,Operations,FixIt Facilities
+552,2026-10-15,Professional Services,Professional Services - October 2026,5486.36,2,Finance,Meridian Consulting Group
+551,2026-10-15,Travel,Travel - October 2026,4478.52,1,Sales,Global Travel Desk
+550,2026-10-15,Logistics,Logistics - October 2026,12986.06,4,Operations,Atlas Freight
+549,2026-10-15,Software & Licenses,Software & Licenses - October 2026,7249.87,5,IT,CloudBridge Software
+548,2026-10-15,Marketing,Marketing - October 2026,17609.75,7,Marketing,BrightWave Media
+547,2026-10-15,Utilities,Utilities - October 2026,3666.3,4,Operations,Metro Utilities
+546,2026-10-15,Rent & Facilities,Rent & Facilities - October 2026,16272.54,4,Operations,Skyline Properties
+533,2026-09-25,Payroll,Payroll and benefits - September 2026,416825.29,3,Human Resources,Internal Payroll
+544,2026-09-15,Insurance,Insurance - September 2026,2314.19,2,Finance,Guardian Insurance
+543,2026-09-15,Office Supplies,Office Supplies - September 2026,1684.61,4,Operations,OfficePro Wholesale
+542,2026-09-15,Training,Training - September 2026,2375.83,3,Human Resources,SkillForge Academy
+541,2026-09-15,Maintenance,Maintenance - September 2026,2929.2,4,Operations,FixIt Facilities
+540,2026-09-15,Professional Services,Professional Services - September 2026,5795.12,2,Finance,Meridian Consulting Group
+539,2026-09-15,Travel,Travel - September 2026,3173.69,1,Sales,Global Travel Desk
+538,2026-09-15,Logistics,Logistics - September 2026,13278.55,4,Operations,Atlas Freight
+537,2026-09-15,Software & Licenses,Software & Licenses - September 2026,6982.35,5,IT,CloudBridge Software
+536,2026-09-15,Marketing,Marketing - September 2026,21357.9,7,Marketing,BrightWave Media
+535,2026-09-15,Utilities,Utilities - September 2026,3574.4,4,Operations,Metro Utilities
+534,2026-09-15,Rent & Facilities,Rent & Facilities - September 2026,15548.71,4,Operations,Skyline Properties
+521,2026-08-25,Payroll,Payroll and benefits - August 2026,415097.33,3,Human Resources,Internal Payroll
+532,2026-08-15,Insurance,Insurance - August 2026,2312.47,2,Finance,Guardian Insurance
+531,2026-08-15,Office Supplies,Office Supplies - August 2026,1419.16,4,Operations,OfficePro Wholesale
+530,2026-08-15,Training,Training - August 2026,1954.27,3,Human Resources,SkillForge Academy
+529,2026-08-15,Maintenance,Maintenance - August 2026,2940.73,4,Operations,FixIt Facilities
+528,2026-08-15,Professional Services,Professional Services - August 2026,4656.94,2,Finance,Meridian Consulting Group
+527,2026-08-15,Travel,Travel - August 2026,4527.0,1,Sales,Global Travel Desk
+526,2026-08-15,Logistics,Logistics - August 2026,12371.82,4,Operations,Atlas Freight
+525,2026-08-15,Software & Licenses,Software & Licenses - August 2026,6960.92,5,IT,CloudBridge Software
+524,2026-08-15,Marketing,Marketing - August 2026,17110.14,7,Marketing,BrightWave Media
+523,2026-08-15,Utilities,Utilities - August 2026,4361.71,4,Operations,Metro Utilities
+522,2026-08-15,Rent & Facilities,Rent & Facilities - August 2026,16278.82,4,Operations,Skyline Properties
+509,2026-07-25,Payroll,Payroll and benefits - July 2026,410945.06,3,Human Resources,Internal Payroll
+520,2026-07-15,Insurance,Insurance - July 2026,2314.96,2,Finance,Guardian Insurance
+519,2026-07-15,Office Supplies,Office Supplies - July 2026,1688.3,4,Operations,OfficePro Wholesale
+518,2026-07-15,Training,Training - July 2026,2212.52,3,Human Resources,SkillForge Academy
+517,2026-07-15,Maintenance,Maintenance - July 2026,2784.21,4,Operations,FixIt Facilities
+516,2026-07-15,Professional Services,Professional Services - July 2026,5021.68,2,Finance,Meridian Consulting Group
+515,2026-07-15,Travel,Travel - July 2026,3444.01,1,Sales,Global Travel Desk
+514,2026-07-15,Logistics,Logistics - July 2026,12318.99,4,Operations,Atlas Freight
+513,2026-07-15,Software & Licenses,Software & Licenses - July 2026,7162.74,5,IT,CloudBridge Software
+512,2026-07-15,Marketing,Marketing - July 2026,19209.57,7,Marketing,BrightWave Media
+511,2026-07-15,Utilities,Utilities - July 2026,4075.67,4,Operations,Metro Utilities
+510,2026-07-15,Rent & Facilities,Rent & Facilities - July 2026,15766.87,4,Operations,Skyline Properties
+496,2026-06-25,Payroll,Payroll and benefits - June 2026,419683.51,3,Human Resources,Internal Payroll
+508,2026-06-18,Professional Services,Regulatory compliance review,36500.0,2,Finance,Cedar Legal & Advisory
+507,2026-06-15,Insurance,Insurance - June 2026,2306.64,2,Finance,Guardian Insurance
+506,2026-06-15,Office Supplies,Office Supplies - June 2026,1294.46,4,Operations,OfficePro Wholesale
+505,2026-06-15,Training,Training - June 2026,2206.86,3,Human Resources,SkillForge Academy
+504,2026-06-15,Maintenance,Maintenance - June 2026,2944.81,4,Operations,FixIt Facilities
+503,2026-06-15,Professional Services,Professional Services - June 2026,5638.94,2,Finance,Meridian Consulting Group
+502,2026-06-15,Travel,Travel - June 2026,4112.42,1,Sales,Global Travel Desk
+501,2026-06-15,Logistics,Logistics - June 2026,13123.32,4,Operations,Atlas Freight
+500,2026-06-15,Software & Licenses,Software & Licenses - June 2026,7295.32,5,IT,CloudBridge Software
+499,2026-06-15,Marketing,Marketing - June 2026,21285.01,7,Marketing,BrightWave Media
+498,2026-06-15,Utilities,Utilities - June 2026,3102.4,4,Operations,Metro Utilities
+497,2026-06-15,Rent & Facilities,Rent & Facilities - June 2026,16188.93,4,Operations,Skyline Properties
+484,2026-05-25,Payroll,Payroll and benefits - May 2026,408649.66,3,Human Resources,Internal Payroll
+495,2026-05-15,Insurance,Insurance - May 2026,2288.69,2,Finance,Guardian Insurance
+494,2026-05-15,Office Supplies,Office Supplies - May 2026,1746.87,4,Operations,OfficePro Wholesale
+493,2026-05-15,Training,Training - May 2026,2362.69,3,Human Resources,SkillForge Academy
+492,2026-05-15,Maintenance,Maintenance - May 2026,2488.7,4,Operations,FixIt Facilities
+491,2026-05-15,Professional Services,Professional Services - May 2026,4679.15,2,Finance,Meridian Consulting Group
+490,2026-05-15,Travel,Travel - May 2026,4448.77,1,Sales,Global Travel Desk
+489,2026-05-15,Logistics,Logistics - May 2026,12866.01,4,Operations,Atlas Freight
+488,2026-05-15,Software & Licenses,Software & Licenses - May 2026,6832.67,5,IT,CloudBridge Software
+487,2026-05-15,Marketing,Marketing - May 2026,22403.19,7,Marketing,BrightWave Media
+486,2026-05-15,Utilities,Utilities - May 2026,3848.42,4,Operations,Metro Utilities
+485,2026-05-15,Rent & Facilities,Rent & Facilities - May 2026,16050.96,4,Operations,Skyline Properties
+472,2026-04-25,Payroll,Payroll and benefits - April 2026,407026.23,3,Human Resources,Internal Payroll
+483,2026-04-15,Insurance,Insurance - April 2026,2286.85,2,Finance,Guardian Insurance
+482,2026-04-15,Office Supplies,Office Supplies - April 2026,1616.46,4,Operations,OfficePro Wholesale
+481,2026-04-15,Training,Training - April 2026,2500.84,3,Human Resources,SkillForge Academy
+480,2026-04-15,Maintenance,Maintenance - April 2026,2637.87,4,Operations,FixIt Facilities
+479,2026-04-15,Professional Services,Professional Services - April 2026,5129.84,2,Finance,Meridian Consulting Group
+478,2026-04-15,Travel,Travel - April 2026,3816.38,1,Sales,Global Travel Desk
+477,2026-04-15,Logistics,Logistics - April 2026,12129.09,4,Operations,Atlas Freight
+476,2026-04-15,Software & Licenses,Software & Licenses - April 2026,7138.49,5,IT,CloudBridge Software
+475,2026-04-15,Marketing,Marketing - April 2026,18523.17,7,Marketing,BrightWave Media
+474,2026-04-15,Utilities,Utilities - April 2026,3859.96,4,Operations,Metro Utilities
+473,2026-04-15,Rent & Facilities,Rent & Facilities - April 2026,16017.57,4,Operations,Skyline Properties
+460,2026-03-25,Payroll,Payroll and benefits - March 2026,401085.42,3,Human Resources,Internal Payroll
+471,2026-03-15,Insurance,Insurance - March 2026,2262.11,2,Finance,Guardian Insurance
+470,2026-03-15,Office Supplies,Office Supplies - March 2026,1367.03,4,Operations,OfficePro Wholesale
+469,2026-03-15,Training,Training - March 2026,1808.09,3,Human Resources,SkillForge Academy
+468,2026-03-15,Maintenance,Maintenance - March 2026,2824.15,4,Operations,FixIt Facilities
+467,2026-03-15,Professional Services,Professional Services - March 2026,4769.02,2,Finance,Meridian Consulting Group
+466,2026-03-15,Travel,Travel - March 2026,3916.84,1,Sales,Global Travel Desk
+465,2026-03-15,Logistics,Logistics - March 2026,12679.88,4,Operations,Atlas Freight
+464,2026-03-15,Software & Licenses,Software & Licenses - March 2026,6811.98,5,IT,CloudBridge Software
+463,2026-03-15,Marketing,Marketing - March 2026,18221.61,7,Marketing,BrightWave Media
+462,2026-03-15,Utilities,Utilities - March 2026,3036.23,4,Operations,Metro Utilities
+461,2026-03-15,Rent & Facilities,Rent & Facilities - March 2026,15591.11,4,Operations,Skyline Properties
+447,2026-02-25,Payroll,Payroll and benefits - February 2026,402603.31,3,Human Resources,Internal Payroll
+459,2026-02-18,Logistics,Emergency freight surcharge,28000.0,4,Operations,Atlas Freight
+458,2026-02-15,Insurance,Insurance - February 2026,2277.9,2,Finance,Guardian Insurance
+457,2026-02-15,Office Supplies,Office Supplies - February 2026,1685.63,4,Operations,OfficePro Wholesale
+456,2026-02-15,Training,Training - February 2026,2462.23,3,Human Resources,SkillForge Academy
+455,2026-02-15,Maintenance,Maintenance - February 2026,2717.23,4,Operations,FixIt Facilities
+454,2026-02-15,Professional Services,Professional Services - February 2026,4826.14,2,Finance,Meridian Consulting Group
+453,2026-02-15,Travel,Travel - February 2026,4387.18,1,Sales,Global Travel Desk
+452,2026-02-15,Logistics,Logistics - February 2026,11735.52,4,Operations,Atlas Freight
+451,2026-02-15,Software & Licenses,Software & Licenses - February 2026,7125.23,5,IT,CloudBridge Software
+450,2026-02-15,Marketing,Marketing - February 2026,19020.51,7,Marketing,BrightWave Media
+449,2026-02-15,Utilities,Utilities - February 2026,3670.59,4,Operations,Metro Utilities
+448,2026-02-15,Rent & Facilities,Rent & Facilities - February 2026,15562.16,4,Operations,Skyline Properties
+435,2026-01-25,Payroll,Payroll and benefits - January 2026,403194.36,3,Human Resources,Internal Payroll
+446,2026-01-15,Insurance,Insurance - January 2026,2276.94,2,Finance,Guardian Insurance
+445,2026-01-15,Office Supplies,Office Supplies - January 2026,1502.53,4,Operations,OfficePro Wholesale
+444,2026-01-15,Training,Training - January 2026,1608.81,3,Human Resources,SkillForge Academy
+443,2026-01-15,Maintenance,Maintenance - January 2026,2519.34,4,Operations,FixIt Facilities
+442,2026-01-15,Professional Services,Professional Services - January 2026,5234.55,2,Finance,Meridian Consulting Group
+441,2026-01-15,Travel,Travel - January 2026,4469.18,1,Sales,Global Travel Desk
+440,2026-01-15,Logistics,Logistics - January 2026,10836.6,4,Operations,Atlas Freight
+439,2026-01-15,Software & Licenses,Software & Licenses - January 2026,6874.08,5,IT,CloudBridge Software
+438,2026-01-15,Marketing,Marketing - January 2026,17169.92,7,Marketing,BrightWave Media
+437,2026-01-15,Utilities,Utilities - January 2026,4304.68,4,Operations,Metro Utilities
+436,2026-01-15,Rent & Facilities,Rent & Facilities - January 2026,15203.63,4,Operations,Skyline Properties
+423,2025-12-25,Payroll,Payroll and benefits - December 2025,395603.41,3,Human Resources,Internal Payroll
+434,2025-12-15,Insurance,Insurance - December 2025,2286.46,2,Finance,Guardian Insurance
+433,2025-12-15,Office Supplies,Office Supplies - December 2025,1553.55,4,Operations,OfficePro Wholesale
+432,2025-12-15,Training,Training - December 2025,1926.7,3,Human Resources,SkillForge Academy
+431,2025-12-15,Maintenance,Maintenance - December 2025,2659.03,4,Operations,FixIt Facilities
+430,2025-12-15,Professional Services,Professional Services - December 2025,4778.49,2,Finance,Meridian Consulting Group
+429,2025-12-15,Travel,Travel - December 2025,3744.01,1,Sales,Global Travel Desk
+428,2025-12-15,Logistics,Logistics - December 2025,11859.83,4,Operations,Atlas Freight
+427,2025-12-15,Software & Licenses,Software & Licenses - December 2025,6765.15,5,IT,CloudBridge Software
+426,2025-12-15,Marketing,Marketing - December 2025,19296.39,7,Marketing,BrightWave Media
+425,2025-12-15,Utilities,Utilities - December 2025,3324.27,4,Operations,Metro Utilities
+424,2025-12-15,Rent & Facilities,Rent & Facilities - December 2025,15861.73,4,Operations,Skyline Properties
+411,2025-11-25,Payroll,Payroll and benefits - November 2025,390260.89,3,Human Resources,Internal Payroll
+422,2025-11-15,Insurance,Insurance - November 2025,2289.15,2,Finance,Guardian Insurance
+421,2025-11-15,Office Supplies,Office Supplies - November 2025,1588.07,4,Operations,OfficePro Wholesale
+420,2025-11-15,Training,Training - November 2025,1585.06,3,Human Resources,SkillForge Academy
+419,2025-11-15,Maintenance,Maintenance - November 2025,2463.5,4,Operations,FixIt Facilities
+418,2025-11-15,Professional Services,Professional Services - November 2025,5459.33,2,Finance,Meridian Consulting Group
+417,2025-11-15,Travel,Travel - November 2025,3184.02,1,Sales,Global Travel Desk
+416,2025-11-15,Logistics,Logistics - November 2025,12682.71,4,Operations,Atlas Freight
+415,2025-11-15,Software & Licenses,Software & Licenses - November 2025,6518.85,5,IT,CloudBridge Software
+414,2025-11-15,Marketing,Marketing - November 2025,19160.59,7,Marketing,BrightWave Media
+413,2025-11-15,Utilities,Utilities - November 2025,3600.22,4,Operations,Metro Utilities
+412,2025-11-15,Rent & Facilities,Rent & Facilities - November 2025,15291.05,4,Operations,Skyline Properties
+399,2025-10-25,Payroll,Payroll and benefits - October 2025,386991.51,3,Human Resources,Internal Payroll
+410,2025-10-15,Insurance,Insurance - October 2025,2272.95,2,Finance,Guardian Insurance
+409,2025-10-15,Office Supplies,Office Supplies - October 2025,1594.52,4,Operations,OfficePro Wholesale
+408,2025-10-15,Training,Training - October 2025,1831.57,3,Human Resources,SkillForge Academy
+407,2025-10-15,Maintenance,Maintenance - October 2025,2590.94,4,Operations,FixIt Facilities
+406,2025-10-15,Professional Services,Professional Services - October 2025,5215.58,2,Finance,Meridian Consulting Group
+405,2025-10-15,Travel,Travel - October 2025,4450.9,1,Sales,Global Travel Desk
+404,2025-10-15,Logistics,Logistics - October 2025,13510.19,4,Operations,Atlas Freight
+403,2025-10-15,Software & Licenses,Software & Licenses - October 2025,6583.57,5,IT,CloudBridge Software
+402,2025-10-15,Marketing,Marketing - October 2025,16984.73,7,Marketing,BrightWave Media
+401,2025-10-15,Utilities,Utilities - October 2025,3463.45,4,Operations,Metro Utilities
+400,2025-10-15,Rent & Facilities,Rent & Facilities - October 2025,15638.21,4,Operations,Skyline Properties
+387,2025-09-25,Payroll,Payroll and benefits - September 2025,372249.87,3,Human Resources,Internal Payroll
+398,2025-09-15,Insurance,Insurance - September 2025,2280.61,2,Finance,Guardian Insurance
+397,2025-09-15,Office Supplies,Office Supplies - September 2025,1669.86,4,Operations,OfficePro Wholesale
+396,2025-09-15,Training,Training - September 2025,2058.51,3,Human Resources,SkillForge Academy
+395,2025-09-15,Maintenance,Maintenance - September 2025,2653.16,4,Operations,FixIt Facilities
+394,2025-09-15,Professional Services,Professional Services - September 2025,5371.52,2,Finance,Meridian Consulting Group
+393,2025-09-15,Travel,Travel - September 2025,3085.99,1,Sales,Global Travel Desk
+392,2025-09-15,Logistics,Logistics - September 2025,11313.51,4,Operations,Atlas Freight
+391,2025-09-15,Software & Licenses,Software & Licenses - September 2025,7013.77,5,IT,CloudBridge Software
+390,2025-09-15,Marketing,Marketing - September 2025,20193.42,7,Marketing,BrightWave Media
+389,2025-09-15,Utilities,Utilities - September 2025,3381.14,4,Operations,Metro Utilities
+388,2025-09-15,Rent & Facilities,Rent & Facilities - September 2025,15542.17,4,Operations,Skyline Properties
+375,2025-08-25,Payroll,Payroll and benefits - August 2025,369934.52,3,Human Resources,Internal Payroll
+386,2025-08-15,Insurance,Insurance - August 2025,2284.91,2,Finance,Guardian Insurance
+385,2025-08-15,Office Supplies,Office Supplies - August 2025,1575.12,4,Operations,OfficePro Wholesale
+384,2025-08-15,Training,Training - August 2025,1942.77,3,Human Resources,SkillForge Academy
+383,2025-08-15,Maintenance,Maintenance - August 2025,2819.48,4,Operations,FixIt Facilities
+382,2025-08-15,Professional Services,Professional Services - August 2025,4743.34,2,Finance,Meridian Consulting Group
+381,2025-08-15,Travel,Travel - August 2025,3902.74,1,Sales,Global Travel Desk
+380,2025-08-15,Logistics,Logistics - August 2025,11059.19,4,Operations,Atlas Freight
+379,2025-08-15,Software & Licenses,Software & Licenses - August 2025,6494.85,5,IT,CloudBridge Software
+378,2025-08-15,Marketing,Marketing - August 2025,17929.52,7,Marketing,BrightWave Media
+377,2025-08-15,Utilities,Utilities - August 2025,4042.21,4,Operations,Metro Utilities
+376,2025-08-15,Rent & Facilities,Rent & Facilities - August 2025,15156.35,4,Operations,Skyline Properties
+363,2025-07-25,Payroll,Payroll and benefits - July 2025,365427.74,3,Human Resources,Internal Payroll
+374,2025-07-15,Insurance,Insurance - July 2025,2285.64,2,Finance,Guardian Insurance
+373,2025-07-15,Office Supplies,Office Supplies - July 2025,1746.28,4,Operations,OfficePro Wholesale
+372,2025-07-15,Training,Training - July 2025,1517.88,3,Human Resources,SkillForge Academy
+371,2025-07-15,Maintenance,Maintenance - July 2025,2489.82,4,Operations,FixIt Facilities
+370,2025-07-15,Professional Services,Professional Services - July 2025,4433.35,2,Finance,Meridian Consulting Group
+369,2025-07-15,Travel,Travel - July 2025,3141.62,1,Sales,Global Travel Desk
+368,2025-07-15,Logistics,Logistics - July 2025,10981.07,4,Operations,Atlas Freight
+367,2025-07-15,Software & Licenses,Software & Licenses - July 2025,6671.79,5,IT,CloudBridge Software
+366,2025-07-15,Marketing,Marketing - July 2025,20303.63,7,Marketing,BrightWave Media
+365,2025-07-15,Utilities,Utilities - July 2025,4322.01,4,Operations,Metro Utilities
+364,2025-07-15,Rent & Facilities,Rent & Facilities - July 2025,15292.48,4,Operations,Skyline Properties
+351,2025-06-25,Payroll,Payroll and benefits - June 2025,371830.07,3,Human Resources,Internal Payroll
+362,2025-06-15,Insurance,Insurance - June 2025,2279.4,2,Finance,Guardian Insurance
+361,2025-06-15,Office Supplies,Office Supplies - June 2025,1431.25,4,Operations,OfficePro Wholesale
+360,2025-06-15,Training,Training - June 2025,2172.81,3,Human Resources,SkillForge Academy
+359,2025-06-15,Maintenance,Maintenance - June 2025,2536.28,4,Operations,FixIt Facilities
+358,2025-06-15,Professional Services,Professional Services - June 2025,5172.71,2,Finance,Meridian Consulting Group
+357,2025-06-15,Travel,Travel - June 2025,3090.84,1,Sales,Global Travel Desk
+356,2025-06-15,Logistics,Logistics - June 2025,10693.77,4,Operations,Atlas Freight
+355,2025-06-15,Software & Licenses,Software & Licenses - June 2025,6716.44,5,IT,CloudBridge Software
+354,2025-06-15,Marketing,Marketing - June 2025,18392.83,7,Marketing,BrightWave Media
+353,2025-06-15,Utilities,Utilities - June 2025,3766.18,4,Operations,Metro Utilities
+352,2025-06-15,Rent & Facilities,Rent & Facilities - June 2025,15391.55,4,Operations,Skyline Properties
+339,2025-05-25,Payroll,Payroll and benefits - May 2025,374071.35,3,Human Resources,Internal Payroll
+350,2025-05-15,Insurance,Insurance - May 2025,2278.26,2,Finance,Guardian Insurance
+349,2025-05-15,Office Supplies,Office Supplies - May 2025,1558.62,4,Operations,OfficePro Wholesale
+348,2025-05-15,Training,Training - May 2025,2254.4,3,Human Resources,SkillForge Academy
+347,2025-05-15,Maintenance,Maintenance - May 2025,2446.21,4,Operations,FixIt Facilities
+346,2025-05-15,Professional Services,Professional Services - May 2025,4398.79,2,Finance,Meridian Consulting Group
+345,2025-05-15,Travel,Travel - May 2025,3571.68,1,Sales,Global Travel Desk
+344,2025-05-15,Logistics,Logistics - May 2025,11356.87,4,Operations,Atlas Freight
+343,2025-05-15,Software & Licenses,Software & Licenses - May 2025,6935.98,5,IT,CloudBridge Software
+342,2025-05-15,Marketing,Marketing - May 2025,17669.4,7,Marketing,BrightWave Media
+341,2025-05-15,Utilities,Utilities - May 2025,3625.71,4,Operations,Metro Utilities
+340,2025-05-15,Rent & Facilities,Rent & Facilities - May 2025,14960.94,4,Operations,Skyline Properties
+327,2025-04-25,Payroll,Payroll and benefits - April 2025,363985.73,3,Human Resources,Internal Payroll
+338,2025-04-15,Insurance,Insurance - April 2025,2255.86,2,Finance,Guardian Insurance
+337,2025-04-15,Office Supplies,Office Supplies - April 2025,1583.68,4,Operations,OfficePro Wholesale
+336,2025-04-15,Training,Training - April 2025,1980.49,3,Human Resources,SkillForge Academy
+335,2025-04-15,Maintenance,Maintenance - April 2025,2608.13,4,Operations,FixIt Facilities
+334,2025-04-15,Professional Services,Professional Services - April 2025,4390.34,2,Finance,Meridian Consulting Group
+333,2025-04-15,Travel,Travel - April 2025,3774.66,1,Sales,Global Travel Desk
+332,2025-04-15,Logistics,Logistics - April 2025,11043.0,4,Operations,Atlas Freight
+331,2025-04-15,Software & Licenses,Software & Licenses - April 2025,6433.94,5,IT,CloudBridge Software
+330,2025-04-15,Marketing,Marketing - April 2025,20316.63,7,Marketing,BrightWave Media
+329,2025-04-15,Utilities,Utilities - April 2025,3167.57,4,Operations,Metro Utilities
+328,2025-04-15,Rent & Facilities,Rent & Facilities - April 2025,14768.93,4,Operations,Skyline Properties
+314,2025-03-25,Payroll,Payroll and benefits - March 2025,365804.19,3,Human Resources,Internal Payroll
+326,2025-03-18,Professional Services,ERP migration consulting engagement,48000.0,2,Finance,Meridian Consulting Group
+325,2025-03-15,Insurance,Insurance - March 2025,2261.32,2,Finance,Guardian Insurance
+324,2025-03-15,Office Supplies,Office Supplies - March 2025,1770.22,4,Operations,OfficePro Wholesale
+323,2025-03-15,Training,Training - March 2025,2420.33,3,Human Resources,SkillForge Academy
+322,2025-03-15,Maintenance,Maintenance - March 2025,2713.26,4,Operations,FixIt Facilities
+321,2025-03-15,Professional Services,Professional Services - March 2025,5188.01,2,Finance,Meridian Consulting Group
+320,2025-03-15,Travel,Travel - March 2025,4211.82,1,Sales,Global Travel Desk
+319,2025-03-15,Logistics,Logistics - March 2025,11009.13,4,Operations,Atlas Freight
+318,2025-03-15,Software & Licenses,Software & Licenses - March 2025,6506.4,5,IT,CloudBridge Software
+317,2025-03-15,Marketing,Marketing - March 2025,17941.45,7,Marketing,BrightWave Media
+316,2025-03-15,Utilities,Utilities - March 2025,3635.62,4,Operations,Metro Utilities
+315,2025-03-15,Rent & Facilities,Rent & Facilities - March 2025,15480.93,4,Operations,Skyline Properties
+302,2025-02-25,Payroll,Payroll and benefits - February 2025,356814.05,3,Human Resources,Internal Payroll
+313,2025-02-15,Insurance,Insurance - February 2025,2238.51,2,Finance,Guardian Insurance
+312,2025-02-15,Office Supplies,Office Supplies - February 2025,1242.92,4,Operations,OfficePro Wholesale
+311,2025-02-15,Training,Training - February 2025,1780.43,3,Human Resources,SkillForge Academy
+310,2025-02-15,Maintenance,Maintenance - February 2025,2713.48,4,Operations,FixIt Facilities
+309,2025-02-15,Professional Services,Professional Services - February 2025,5314.51,2,Finance,Meridian Consulting Group
+308,2025-02-15,Travel,Travel - February 2025,3370.45,1,Sales,Global Travel Desk
+307,2025-02-15,Logistics,Logistics - February 2025,10745.01,4,Operations,Atlas Freight
+306,2025-02-15,Software & Licenses,Software & Licenses - February 2025,6530.26,5,IT,CloudBridge Software
+305,2025-02-15,Marketing,Marketing - February 2025,18929.63,7,Marketing,BrightWave Media
+304,2025-02-15,Utilities,Utilities - February 2025,3842.67,4,Operations,Metro Utilities
+303,2025-02-15,Rent & Facilities,Rent & Facilities - February 2025,15157.87,4,Operations,Skyline Properties
+290,2025-01-25,Payroll,Payroll and benefits - January 2025,354551.04,3,Human Resources,Internal Payroll
+301,2025-01-15,Insurance,Insurance - January 2025,2252.69,2,Finance,Guardian Insurance
+300,2025-01-15,Office Supplies,Office Supplies - January 2025,1338.51,4,Operations,OfficePro Wholesale
+299,2025-01-15,Training,Training - January 2025,2161.32,3,Human Resources,SkillForge Academy
+298,2025-01-15,Maintenance,Maintenance - January 2025,2424.28,4,Operations,FixIt Facilities
+297,2025-01-15,Professional Services,Professional Services - January 2025,5647.62,2,Finance,Meridian Consulting Group
+296,2025-01-15,Travel,Travel - January 2025,3352.8,1,Sales,Global Travel Desk
+295,2025-01-15,Logistics,Logistics - January 2025,9983.03,4,Operations,Atlas Freight
+294,2025-01-15,Software & Licenses,Software & Licenses - January 2025,6487.72,5,IT,CloudBridge Software
+293,2025-01-15,Marketing,Marketing - January 2025,15495.39,7,Marketing,BrightWave Media
+292,2025-01-15,Utilities,Utilities - January 2025,3828.66,4,Operations,Metro Utilities
+291,2025-01-15,Rent & Facilities,Rent & Facilities - January 2025,15105.34,4,Operations,Skyline Properties
+278,2024-12-25,Payroll,Payroll and benefits - December 2024,358354.78,3,Human Resources,Internal Payroll
+289,2024-12-15,Insurance,Insurance - December 2024,2250.49,2,Finance,Guardian Insurance
+288,2024-12-15,Office Supplies,Office Supplies - December 2024,1235.0,4,Operations,OfficePro Wholesale
+287,2024-12-15,Training,Training - December 2024,1538.41,3,Human Resources,SkillForge Academy
+286,2024-12-15,Maintenance,Maintenance - December 2024,2753.45,4,Operations,FixIt Facilities
+285,2024-12-15,Professional Services,Professional Services - December 2024,5260.91,2,Finance,Meridian Consulting Group
+284,2024-12-15,Travel,Travel - December 2024,3025.48,1,Sales,Global Travel Desk
+283,2024-12-15,Logistics,Logistics - December 2024,11947.63,4,Operations,Atlas Freight
+282,2024-12-15,Software & Licenses,Software & Licenses - December 2024,6635.47,5,IT,CloudBridge Software
+281,2024-12-15,Marketing,Marketing - December 2024,20156.92,7,Marketing,BrightWave Media
+280,2024-12-15,Utilities,Utilities - December 2024,3522.62,4,Operations,Metro Utilities
+279,2024-12-15,Rent & Facilities,Rent & Facilities - December 2024,15342.34,4,Operations,Skyline Properties
+266,2024-11-25,Payroll,Payroll and benefits - November 2024,354500.29,3,Human Resources,Internal Payroll
+277,2024-11-15,Insurance,Insurance - November 2024,2263.19,2,Finance,Guardian Insurance
+276,2024-11-15,Office Supplies,Office Supplies - November 2024,1255.24,4,Operations,OfficePro Wholesale
+275,2024-11-15,Training,Training - November 2024,1721.42,3,Human Resources,SkillForge Academy
+274,2024-11-15,Maintenance,Maintenance - November 2024,2364.07,4,Operations,FixIt Facilities
+273,2024-11-15,Professional Services,Professional Services - November 2024,4527.06,2,Finance,Meridian Consulting Group
+272,2024-11-15,Travel,Travel - November 2024,3394.15,1,Sales,Global Travel Desk
+271,2024-11-15,Logistics,Logistics - November 2024,11852.55,4,Operations,Atlas Freight
+270,2024-11-15,Software & Licenses,Software & Licenses - November 2024,6381.69,5,IT,CloudBridge Software
+269,2024-11-15,Marketing,Marketing - November 2024,18311.67,7,Marketing,BrightWave Media
+268,2024-11-15,Utilities,Utilities - November 2024,3586.29,4,Operations,Metro Utilities
+267,2024-11-15,Rent & Facilities,Rent & Facilities - November 2024,14788.42,4,Operations,Skyline Properties
+253,2024-10-25,Payroll,Payroll and benefits - October 2024,361415.21,3,Human Resources,Internal Payroll
+265,2024-10-18,Marketing,Annual trade show sponsorship,42000.0,7,Marketing,Global Expo Partners
+264,2024-10-15,Insurance,Insurance - October 2024,2235.37,2,Finance,Guardian Insurance
+263,2024-10-15,Office Supplies,Office Supplies - October 2024,1321.77,4,Operations,OfficePro Wholesale
+262,2024-10-15,Training,Training - October 2024,2232.21,3,Human Resources,SkillForge Academy
+261,2024-10-15,Maintenance,Maintenance - October 2024,2551.37,4,Operations,FixIt Facilities
+260,2024-10-15,Professional Services,Professional Services - October 2024,4250.69,2,Finance,Meridian Consulting Group
+259,2024-10-15,Travel,Travel - October 2024,4357.86,1,Sales,Global Travel Desk
+258,2024-10-15,Logistics,Logistics - October 2024,10529.65,4,Operations,Atlas Freight
+257,2024-10-15,Software & Licenses,Software & Licenses - October 2024,6537.03,5,IT,CloudBridge Software
+256,2024-10-15,Marketing,Marketing - October 2024,16995.39,7,Marketing,BrightWave Media
+255,2024-10-15,Utilities,Utilities - October 2024,3659.62,4,Operations,Metro Utilities
+254,2024-10-15,Rent & Facilities,Rent & Facilities - October 2024,15046.35,4,Operations,Skyline Properties
+241,2024-09-25,Payroll,Payroll and benefits - September 2024,354681.32,3,Human Resources,Internal Payroll
+252,2024-09-15,Insurance,Insurance - September 2024,2242.25,2,Finance,Guardian Insurance
+251,2024-09-15,Office Supplies,Office Supplies - September 2024,1474.43,4,Operations,OfficePro Wholesale
+250,2024-09-15,Training,Training - September 2024,2286.38,3,Human Resources,SkillForge Academy
+249,2024-09-15,Maintenance,Maintenance - September 2024,2342.55,4,Operations,FixIt Facilities
+248,2024-09-15,Professional Services,Professional Services - September 2024,5219.18,2,Finance,Meridian Consulting Group
+247,2024-09-15,Travel,Travel - September 2024,4242.9,1,Sales,Global Travel Desk
+246,2024-09-15,Logistics,Logistics - September 2024,10557.77,4,Operations,Atlas Freight
+245,2024-09-15,Software & Licenses,Software & Licenses - September 2024,6447.08,5,IT,CloudBridge Software
+244,2024-09-15,Marketing,Marketing - September 2024,18899.75,7,Marketing,BrightWave Media
+243,2024-09-15,Utilities,Utilities - September 2024,3136.94,4,Operations,Metro Utilities
+242,2024-09-15,Rent & Facilities,Rent & Facilities - September 2024,15117.42,4,Operations,Skyline Properties
+229,2024-08-25,Payroll,Payroll and benefits - August 2024,350720.44,3,Human Resources,Internal Payroll
+240,2024-08-15,Insurance,Insurance - August 2024,2251.18,2,Finance,Guardian Insurance
+239,2024-08-15,Office Supplies,Office Supplies - August 2024,1294.46,4,Operations,OfficePro Wholesale
+238,2024-08-15,Training,Training - August 2024,1936.81,3,Human Resources,SkillForge Academy
+237,2024-08-15,Maintenance,Maintenance - August 2024,2537.5,4,Operations,FixIt Facilities
+236,2024-08-15,Professional Services,Professional Services - August 2024,4243.28,2,Finance,Meridian Consulting Group
+235,2024-08-15,Travel,Travel - August 2024,3552.11,1,Sales,Global Travel Desk
+234,2024-08-15,Logistics,Logistics - August 2024,9998.45,4,Operations,Atlas Freight
+233,2024-08-15,Software & Licenses,Software & Licenses - August 2024,6466.27,5,IT,CloudBridge Software
+232,2024-08-15,Marketing,Marketing - August 2024,16315.85,7,Marketing,BrightWave Media
+231,2024-08-15,Utilities,Utilities - August 2024,4018.83,4,Operations,Metro Utilities
+230,2024-08-15,Rent & Facilities,Rent & Facilities - August 2024,14899.62,4,Operations,Skyline Properties
+217,2024-07-25,Payroll,Payroll and benefits - July 2024,347428.7,3,Human Resources,Internal Payroll
+228,2024-07-15,Insurance,Insurance - July 2024,2245.73,2,Finance,Guardian Insurance
+227,2024-07-15,Office Supplies,Office Supplies - July 2024,1661.06,4,Operations,OfficePro Wholesale
+226,2024-07-15,Training,Training - July 2024,2228.9,3,Human Resources,SkillForge Academy
+225,2024-07-15,Maintenance,Maintenance - July 2024,2770.69,4,Operations,FixIt Facilities
+224,2024-07-15,Professional Services,Professional Services - July 2024,4795.95,2,Finance,Meridian Consulting Group
+223,2024-07-15,Travel,Travel - July 2024,4139.35,1,Sales,Global Travel Desk
+222,2024-07-15,Logistics,Logistics - July 2024,10459.34,4,Operations,Atlas Freight
+221,2024-07-15,Software & Licenses,Software & Licenses - July 2024,6506.24,5,IT,CloudBridge Software
+220,2024-07-15,Marketing,Marketing - July 2024,18240.37,7,Marketing,BrightWave Media
+219,2024-07-15,Utilities,Utilities - July 2024,4185.91,4,Operations,Metro Utilities
+218,2024-07-15,Rent & Facilities,Rent & Facilities - July 2024,14590.82,4,Operations,Skyline Properties
+205,2024-06-25,Payroll,Payroll and benefits - June 2024,337329.63,3,Human Resources,Internal Payroll
+216,2024-06-15,Insurance,Insurance - June 2024,2234.56,2,Finance,Guardian Insurance
+215,2024-06-15,Office Supplies,Office Supplies - June 2024,1494.34,4,Operations,OfficePro Wholesale
+214,2024-06-15,Training,Training - June 2024,2070.66,3,Human Resources,SkillForge Academy
+213,2024-06-15,Maintenance,Maintenance - June 2024,2439.01,4,Operations,FixIt Facilities
+212,2024-06-15,Professional Services,Professional Services - June 2024,4119.64,2,Finance,Meridian Consulting Group
+211,2024-06-15,Travel,Travel - June 2024,4085.53,1,Sales,Global Travel Desk
+210,2024-06-15,Logistics,Logistics - June 2024,11082.54,4,Operations,Atlas Freight
+209,2024-06-15,Software & Licenses,Software & Licenses - June 2024,6545.02,5,IT,CloudBridge Software
+208,2024-06-15,Marketing,Marketing - June 2024,13770.21,7,Marketing,BrightWave Media
+207,2024-06-15,Utilities,Utilities - June 2024,3313.96,4,Operations,Metro Utilities
+206,2024-06-15,Rent & Facilities,Rent & Facilities - June 2024,14317.68,4,Operations,Skyline Properties
+193,2024-05-25,Payroll,Payroll and benefits - May 2024,337666.53,3,Human Resources,Internal Payroll
+204,2024-05-15,Insurance,Insurance - May 2024,2218.08,2,Finance,Guardian Insurance
+203,2024-05-15,Office Supplies,Office Supplies - May 2024,1595.1,4,Operations,OfficePro Wholesale
+202,2024-05-15,Training,Training - May 2024,2148.01,3,Human Resources,SkillForge Academy
+201,2024-05-15,Maintenance,Maintenance - May 2024,2333.46,4,Operations,FixIt Facilities
+200,2024-05-15,Professional Services,Professional Services - May 2024,4419.74,2,Finance,Meridian Consulting Group
+199,2024-05-15,Travel,Travel - May 2024,2906.1,1,Sales,Global Travel Desk
+198,2024-05-15,Logistics,Logistics - May 2024,10685.75,4,Operations,Atlas Freight
+197,2024-05-15,Software & Licenses,Software & Licenses - May 2024,6176.14,5,IT,CloudBridge Software
+196,2024-05-15,Marketing,Marketing - May 2024,14122.76,7,Marketing,BrightWave Media
+195,2024-05-15,Utilities,Utilities - May 2024,3095.71,4,Operations,Metro Utilities
+194,2024-05-15,Rent & Facilities,Rent & Facilities - May 2024,14874.26,4,Operations,Skyline Properties
+181,2024-04-25,Payroll,Payroll and benefits - April 2024,342112.73,3,Human Resources,Internal Payroll
+192,2024-04-15,Insurance,Insurance - April 2024,2236.02,2,Finance,Guardian Insurance
+191,2024-04-15,Office Supplies,Office Supplies - April 2024,1321.58,4,Operations,OfficePro Wholesale
+190,2024-04-15,Training,Training - April 2024,2051.3,3,Human Resources,SkillForge Academy
+189,2024-04-15,Maintenance,Maintenance - April 2024,2621.47,4,Operations,FixIt Facilities
+188,2024-04-15,Professional Services,Professional Services - April 2024,4631.7,2,Finance,Meridian Consulting Group
+187,2024-04-15,Travel,Travel - April 2024,3952.26,1,Sales,Global Travel Desk
+186,2024-04-15,Logistics,Logistics - April 2024,9885.88,4,Operations,Atlas Freight
+185,2024-04-15,Software & Licenses,Software & Licenses - April 2024,6169.36,5,IT,CloudBridge Software
+184,2024-04-15,Marketing,Marketing - April 2024,19011.43,7,Marketing,BrightWave Media
+183,2024-04-15,Utilities,Utilities - April 2024,3470.15,4,Operations,Metro Utilities
+182,2024-04-15,Rent & Facilities,Rent & Facilities - April 2024,14287.2,4,Operations,Skyline Properties
+169,2024-03-25,Payroll,Payroll and benefits - March 2024,333861.62,3,Human Resources,Internal Payroll
+180,2024-03-15,Insurance,Insurance - March 2024,2242.97,2,Finance,Guardian Insurance
+179,2024-03-15,Office Supplies,Office Supplies - March 2024,1304.54,4,Operations,OfficePro Wholesale
+178,2024-03-15,Training,Training - March 2024,1966.89,3,Human Resources,SkillForge Academy
+177,2024-03-15,Maintenance,Maintenance - March 2024,2501.49,4,Operations,FixIt Facilities
+176,2024-03-15,Professional Services,Professional Services - March 2024,4974.18,2,Finance,Meridian Consulting Group
+175,2024-03-15,Travel,Travel - March 2024,3847.07,1,Sales,Global Travel Desk
+174,2024-03-15,Logistics,Logistics - March 2024,10194.56,4,Operations,Atlas Freight
+173,2024-03-15,Software & Licenses,Software & Licenses - March 2024,6244.98,5,IT,CloudBridge Software
+172,2024-03-15,Marketing,Marketing - March 2024,17313.01,7,Marketing,BrightWave Media
+171,2024-03-15,Utilities,Utilities - March 2024,3651.96,4,Operations,Metro Utilities
+170,2024-03-15,Rent & Facilities,Rent & Facilities - March 2024,14630.3,4,Operations,Skyline Properties
+157,2024-02-25,Payroll,Payroll and benefits - February 2024,333617.6,3,Human Resources,Internal Payroll
+168,2024-02-15,Insurance,Insurance - February 2024,2229.23,2,Finance,Guardian Insurance
+167,2024-02-15,Office Supplies,Office Supplies - February 2024,1347.65,4,Operations,OfficePro Wholesale
+166,2024-02-15,Training,Training - February 2024,1798.08,3,Human Resources,SkillForge Academy
+165,2024-02-15,Maintenance,Maintenance - February 2024,2346.42,4,Operations,FixIt Facilities
+164,2024-02-15,Professional Services,Professional Services - February 2024,5327.9,2,Finance,Meridian Consulting Group
+163,2024-02-15,Travel,Travel - February 2024,3317.22,1,Sales,Global Travel Desk
+162,2024-02-15,Logistics,Logistics - February 2024,9598.15,4,Operations,Atlas Freight
+161,2024-02-15,Software & Licenses,Software & Licenses - February 2024,6052.94,5,IT,CloudBridge Software
+160,2024-02-15,Marketing,Marketing - February 2024,17836.45,7,Marketing,BrightWave Media
+159,2024-02-15,Utilities,Utilities - February 2024,3448.15,4,Operations,Metro Utilities
+158,2024-02-15,Rent & Facilities,Rent & Facilities - February 2024,14410.56,4,Operations,Skyline Properties
+145,2024-01-25,Payroll,Payroll and benefits - January 2024,330839.82,3,Human Resources,Internal Payroll
+156,2024-01-15,Insurance,Insurance - January 2024,2231.18,2,Finance,Guardian Insurance
+155,2024-01-15,Office Supplies,Office Supplies - January 2024,1352.44,4,Operations,OfficePro Wholesale
+154,2024-01-15,Training,Training - January 2024,2220.59,3,Human Resources,SkillForge Academy
+153,2024-01-15,Maintenance,Maintenance - January 2024,2310.02,4,Operations,FixIt Facilities
+152,2024-01-15,Professional Services,Professional Services - January 2024,4654.1,2,Finance,Meridian Consulting Group
+151,2024-01-15,Travel,Travel - January 2024,3015.73,1,Sales,Global Travel Desk
+150,2024-01-15,Logistics,Logistics - January 2024,9360.28,4,Operations,Atlas Freight
+149,2024-01-15,Software & Licenses,Software & Licenses - January 2024,6012.23,5,IT,CloudBridge Software
+148,2024-01-15,Marketing,Marketing - January 2024,15789.45,7,Marketing,BrightWave Media
+147,2024-01-15,Utilities,Utilities - January 2024,3794.84,4,Operations,Metro Utilities
+146,2024-01-15,Rent & Facilities,Rent & Facilities - January 2024,14376.65,4,Operations,Skyline Properties
+133,2023-12-25,Payroll,Payroll and benefits - December 2023,331659.66,3,Human Resources,Internal Payroll
+144,2023-12-15,Insurance,Insurance - December 2023,2208.5,2,Finance,Guardian Insurance
+143,2023-12-15,Office Supplies,Office Supplies - December 2023,1386.32,4,Operations,OfficePro Wholesale
+142,2023-12-15,Training,Training - December 2023,2044.2,3,Human Resources,SkillForge Academy
+141,2023-12-15,Maintenance,Maintenance - December 2023,2559.81,4,Operations,FixIt Facilities
+140,2023-12-15,Professional Services,Professional Services - December 2023,5035.51,2,Finance,Meridian Consulting Group
+139,2023-12-15,Travel,Travel - December 2023,3293.4,1,Sales,Global Travel Desk
+138,2023-12-15,Logistics,Logistics - December 2023,10791.58,4,Operations,Atlas Freight
+137,2023-12-15,Software & Licenses,Software & Licenses - December 2023,6457.17,5,IT,CloudBridge Software
+136,2023-12-15,Marketing,Marketing - December 2023,20147.75,7,Marketing,BrightWave Media
+135,2023-12-15,Utilities,Utilities - December 2023,3501.4,4,Operations,Metro Utilities
+134,2023-12-15,Rent & Facilities,Rent & Facilities - December 2023,14432.5,4,Operations,Skyline Properties
+121,2023-11-25,Payroll,Payroll and benefits - November 2023,331867.32,3,Human Resources,Internal Payroll
+132,2023-11-15,Insurance,Insurance - November 2023,2239.34,2,Finance,Guardian Insurance
+131,2023-11-15,Office Supplies,Office Supplies - November 2023,1534.47,4,Operations,OfficePro Wholesale
+130,2023-11-15,Training,Training - November 2023,1884.98,3,Human Resources,SkillForge Academy
+129,2023-11-15,Maintenance,Maintenance - November 2023,2792.34,4,Operations,FixIt Facilities
+128,2023-11-15,Professional Services,Professional Services - November 2023,4134.27,2,Finance,Meridian Consulting Group
+127,2023-11-15,Travel,Travel - November 2023,3579.46,1,Sales,Global Travel Desk
+126,2023-11-15,Logistics,Logistics - November 2023,11813.59,4,Operations,Atlas Freight
+125,2023-11-15,Software & Licenses,Software & Licenses - November 2023,6348.49,5,IT,CloudBridge Software
+124,2023-11-15,Marketing,Marketing - November 2023,20233.9,7,Marketing,BrightWave Media
+123,2023-11-15,Utilities,Utilities - November 2023,3000.29,4,Operations,Metro Utilities
+122,2023-11-15,Rent & Facilities,Rent & Facilities - November 2023,14443.08,4,Operations,Skyline Properties
+109,2023-10-25,Payroll,Payroll and benefits - October 2023,326996.97,3,Human Resources,Internal Payroll
+120,2023-10-15,Insurance,Insurance - October 2023,2237.86,2,Finance,Guardian Insurance
+119,2023-10-15,Office Supplies,Office Supplies - October 2023,1312.82,4,Operations,OfficePro Wholesale
+118,2023-10-15,Training,Training - October 2023,2149.12,3,Human Resources,SkillForge Academy
+117,2023-10-15,Maintenance,Maintenance - October 2023,2565.06,4,Operations,FixIt Facilities
+116,2023-10-15,Professional Services,Professional Services - October 2023,5229.25,2,Finance,Meridian Consulting Group
+115,2023-10-15,Travel,Travel - October 2023,3772.88,1,Sales,Global Travel Desk
+114,2023-10-15,Logistics,Logistics - October 2023,9435.0,4,Operations,Atlas Freight
+113,2023-10-15,Software & Licenses,Software & Licenses - October 2023,6453.55,5,IT,CloudBridge Software
+112,2023-10-15,Marketing,Marketing - October 2023,14063.59,7,Marketing,BrightWave Media
+111,2023-10-15,Utilities,Utilities - October 2023,2892.92,4,Operations,Metro Utilities
+110,2023-10-15,Rent & Facilities,Rent & Facilities - October 2023,14426.74,4,Operations,Skyline Properties
+97,2023-09-25,Payroll,Payroll and benefits - September 2023,332096.43,3,Human Resources,Internal Payroll
+108,2023-09-15,Insurance,Insurance - September 2023,2215.36,2,Finance,Guardian Insurance
+107,2023-09-15,Office Supplies,Office Supplies - September 2023,1547.24,4,Operations,OfficePro Wholesale
+106,2023-09-15,Training,Training - September 2023,2291.08,3,Human Resources,SkillForge Academy
+105,2023-09-15,Maintenance,Maintenance - September 2023,2350.43,4,Operations,FixIt Facilities
+104,2023-09-15,Professional Services,Professional Services - September 2023,3952.96,2,Finance,Meridian Consulting Group
+103,2023-09-15,Travel,Travel - September 2023,3773.03,1,Sales,Global Travel Desk
+102,2023-09-15,Logistics,Logistics - September 2023,9618.29,4,Operations,Atlas Freight
+101,2023-09-15,Software & Licenses,Software & Licenses - September 2023,6441.79,5,IT,CloudBridge Software
+100,2023-09-15,Marketing,Marketing - September 2023,17503.21,7,Marketing,BrightWave Media
+99,2023-09-15,Utilities,Utilities - September 2023,2879.83,4,Operations,Metro Utilities
+98,2023-09-15,Rent & Facilities,Rent & Facilities - September 2023,14393.55,4,Operations,Skyline Properties
+85,2023-08-25,Payroll,Payroll and benefits - August 2023,329200.49,3,Human Resources,Internal Payroll
+96,2023-08-15,Insurance,Insurance - August 2023,2229.15,2,Finance,Guardian Insurance
+95,2023-08-15,Office Supplies,Office Supplies - August 2023,1442.49,4,Operations,OfficePro Wholesale
+94,2023-08-15,Training,Training - August 2023,1746.84,3,Human Resources,SkillForge Academy
+93,2023-08-15,Maintenance,Maintenance - August 2023,2514.65,4,Operations,FixIt Facilities
+92,2023-08-15,Professional Services,Professional Services - August 2023,5163.09,2,Finance,Meridian Consulting Group
+91,2023-08-15,Travel,Travel - August 2023,3797.56,1,Sales,Global Travel Desk
+90,2023-08-15,Logistics,Logistics - August 2023,8463.83,4,Operations,Atlas Freight
+89,2023-08-15,Software & Licenses,Software & Licenses - August 2023,6366.32,5,IT,CloudBridge Software
+88,2023-08-15,Marketing,Marketing - August 2023,15779.43,7,Marketing,BrightWave Media
+87,2023-08-15,Utilities,Utilities - August 2023,3860.98,4,Operations,Metro Utilities
+86,2023-08-15,Rent & Facilities,Rent & Facilities - August 2023,14246.59,4,Operations,Skyline Properties
+73,2023-07-25,Payroll,Payroll and benefits - July 2023,332749.26,3,Human Resources,Internal Payroll
+84,2023-07-15,Insurance,Insurance - July 2023,2226.19,2,Finance,Guardian Insurance
+83,2023-07-15,Office Supplies,Office Supplies - July 2023,1295.79,4,Operations,OfficePro Wholesale
+82,2023-07-15,Training,Training - July 2023,1878.99,3,Human Resources,SkillForge Academy
+81,2023-07-15,Maintenance,Maintenance - July 2023,2381.84,4,Operations,FixIt Facilities
+80,2023-07-15,Professional Services,Professional Services - July 2023,4407.35,2,Finance,Meridian Consulting Group
+79,2023-07-15,Travel,Travel - July 2023,3257.02,1,Sales,Global Travel Desk
+78,2023-07-15,Logistics,Logistics - July 2023,9025.25,4,Operations,Atlas Freight
+77,2023-07-15,Software & Licenses,Software & Licenses - July 2023,6263.35,5,IT,CloudBridge Software
+76,2023-07-15,Marketing,Marketing - July 2023,17298.97,7,Marketing,BrightWave Media
+75,2023-07-15,Utilities,Utilities - July 2023,3507.27,4,Operations,Metro Utilities
+74,2023-07-15,Rent & Facilities,Rent & Facilities - July 2023,14623.63,4,Operations,Skyline Properties
+61,2023-06-25,Payroll,Payroll and benefits - June 2023,316045.41,3,Human Resources,Internal Payroll
+72,2023-06-15,Insurance,Insurance - June 2023,2228.12,2,Finance,Guardian Insurance
+71,2023-06-15,Office Supplies,Office Supplies - June 2023,1260.94,4,Operations,OfficePro Wholesale
+70,2023-06-15,Training,Training - June 2023,1575.66,3,Human Resources,SkillForge Academy
+69,2023-06-15,Maintenance,Maintenance - June 2023,2552.07,4,Operations,FixIt Facilities
+68,2023-06-15,Professional Services,Professional Services - June 2023,4820.95,2,Finance,Meridian Consulting Group
+67,2023-06-15,Travel,Travel - June 2023,3993.28,1,Sales,Global Travel Desk
+66,2023-06-15,Logistics,Logistics - June 2023,9570.12,4,Operations,Atlas Freight
+65,2023-06-15,Software & Licenses,Software & Licenses - June 2023,5917.92,5,IT,CloudBridge Software
+64,2023-06-15,Marketing,Marketing - June 2023,14979.38,7,Marketing,BrightWave Media
+63,2023-06-15,Utilities,Utilities - June 2023,2938.05,4,Operations,Metro Utilities
+62,2023-06-15,Rent & Facilities,Rent & Facilities - June 2023,14058.14,4,Operations,Skyline Properties
+49,2023-05-25,Payroll,Payroll and benefits - May 2023,319837.17,3,Human Resources,Internal Payroll
+60,2023-05-15,Insurance,Insurance - May 2023,2202.44,2,Finance,Guardian Insurance
+59,2023-05-15,Office Supplies,Office Supplies - May 2023,1227.83,4,Operations,OfficePro Wholesale
+58,2023-05-15,Training,Training - May 2023,1600.95,3,Human Resources,SkillForge Academy
+57,2023-05-15,Maintenance,Maintenance - May 2023,2653.47,4,Operations,FixIt Facilities
+56,2023-05-15,Professional Services,Professional Services - May 2023,4918.09,2,Finance,Meridian Consulting Group
+55,2023-05-15,Travel,Travel - May 2023,3063.65,1,Sales,Global Travel Desk
+54,2023-05-15,Logistics,Logistics - May 2023,9071.16,4,Operations,Atlas Freight
+53,2023-05-15,Software & Licenses,Software & Licenses - May 2023,6056.54,5,IT,CloudBridge Software
+52,2023-05-15,Marketing,Marketing - May 2023,16650.17,7,Marketing,BrightWave Media
+51,2023-05-15,Utilities,Utilities - May 2023,3556.36,4,Operations,Metro Utilities
+50,2023-05-15,Rent & Facilities,Rent & Facilities - May 2023,14107.14,4,Operations,Skyline Properties
+37,2023-04-25,Payroll,Payroll and benefits - April 2023,321973.98,3,Human Resources,Internal Payroll
+48,2023-04-15,Insurance,Insurance - April 2023,2200.41,2,Finance,Guardian Insurance
+47,2023-04-15,Office Supplies,Office Supplies - April 2023,1313.9,4,Operations,OfficePro Wholesale
+46,2023-04-15,Training,Training - April 2023,1984.71,3,Human Resources,SkillForge Academy
+45,2023-04-15,Maintenance,Maintenance - April 2023,2301.31,4,Operations,FixIt Facilities
+44,2023-04-15,Professional Services,Professional Services - April 2023,4225.32,2,Finance,Meridian Consulting Group
+43,2023-04-15,Travel,Travel - April 2023,3618.19,1,Sales,Global Travel Desk
+42,2023-04-15,Logistics,Logistics - April 2023,8538.69,4,Operations,Atlas Freight
+41,2023-04-15,Software & Licenses,Software & Licenses - April 2023,6323.0,5,IT,CloudBridge Software
+40,2023-04-15,Marketing,Marketing - April 2023,13565.78,7,Marketing,BrightWave Media
+39,2023-04-15,Utilities,Utilities - April 2023,3487.64,4,Operations,Metro Utilities
+38,2023-04-15,Rent & Facilities,Rent & Facilities - April 2023,14077.6,4,Operations,Skyline Properties
+25,2023-03-25,Payroll,Payroll and benefits - March 2023,313250.35,3,Human Resources,Internal Payroll
+36,2023-03-15,Insurance,Insurance - March 2023,2213.85,2,Finance,Guardian Insurance
+35,2023-03-15,Office Supplies,Office Supplies - March 2023,1435.19,4,Operations,OfficePro Wholesale
+34,2023-03-15,Training,Training - March 2023,2076.49,3,Human Resources,SkillForge Academy
+33,2023-03-15,Maintenance,Maintenance - March 2023,2284.71,4,Operations,FixIt Facilities
+32,2023-03-15,Professional Services,Professional Services - March 2023,4552.21,2,Finance,Meridian Consulting Group
+31,2023-03-15,Travel,Travel - March 2023,3147.12,1,Sales,Global Travel Desk
+30,2023-03-15,Logistics,Logistics - March 2023,9580.32,4,Operations,Atlas Freight
+29,2023-03-15,Software & Licenses,Software & Licenses - March 2023,6336.05,5,IT,CloudBridge Software
+28,2023-03-15,Marketing,Marketing - March 2023,17268.36,7,Marketing,BrightWave Media
+27,2023-03-15,Utilities,Utilities - March 2023,2942.61,4,Operations,Metro Utilities
+26,2023-03-15,Rent & Facilities,Rent & Facilities - March 2023,13758.99,4,Operations,Skyline Properties
+13,2023-02-25,Payroll,Payroll and benefits - February 2023,314294.23,3,Human Resources,Internal Payroll
+24,2023-02-15,Insurance,Insurance - February 2023,2203.26,2,Finance,Guardian Insurance
+23,2023-02-15,Office Supplies,Office Supplies - February 2023,1284.64,4,Operations,OfficePro Wholesale
+22,2023-02-15,Training,Training - February 2023,2124.84,3,Human Resources,SkillForge Academy
+21,2023-02-15,Maintenance,Maintenance - February 2023,2266.26,4,Operations,FixIt Facilities
+20,2023-02-15,Professional Services,Professional Services - February 2023,4473.41,2,Finance,Meridian Consulting Group
+19,2023-02-15,Travel,Travel - February 2023,3186.41,1,Sales,Global Travel Desk
+18,2023-02-15,Logistics,Logistics - February 2023,7701.83,4,Operations,Atlas Freight
+17,2023-02-15,Software & Licenses,Software & Licenses - February 2023,6169.25,5,IT,CloudBridge Software
+16,2023-02-15,Marketing,Marketing - February 2023,15355.45,7,Marketing,BrightWave Media
+15,2023-02-15,Utilities,Utilities - February 2023,4062.84,4,Operations,Metro Utilities
+14,2023-02-15,Rent & Facilities,Rent & Facilities - February 2023,14043.94,4,Operations,Skyline Properties
+1,2023-01-25,Payroll,Payroll and benefits - January 2023,318192.6,3,Human Resources,Internal Payroll
+12,2023-01-15,Insurance,Insurance - January 2023,2198.89,2,Finance,Guardian Insurance
+11,2023-01-15,Office Supplies,Office Supplies - January 2023,1287.51,4,Operations,OfficePro Wholesale
+10,2023-01-15,Training,Training - January 2023,1899.66,3,Human Resources,SkillForge Academy
+9,2023-01-15,Maintenance,Maintenance - January 2023,2357.13,4,Operations,FixIt Facilities
+8,2023-01-15,Professional Services,Professional Services - January 2023,4005.99,2,Finance,Meridian Consulting Group
+7,2023-01-15,Travel,Travel - January 2023,3424.66,1,Sales,Global Travel Desk
+6,2023-01-15,Logistics,Logistics - January 2023,8106.18,4,Operations,Atlas Freight
+5,2023-01-15,Software & Licenses,Software & Licenses - January 2023,5891.91,5,IT,CloudBridge Software
+4,2023-01-15,Marketing,Marketing - January 2023,15050.09,7,Marketing,BrightWave Media
+3,2023-01-15,Utilities,Utilities - January 2023,4030.83,4,Operations,Metro Utilities
+2,2023-01-15,Rent & Facilities,Rent & Facilities - January 2023,13761.5,4,Operations,Skyline Properties

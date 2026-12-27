@@ -1,0 +1,2 @@
+employee_code,full_name,email,department_id,position,hire_date,salary,status,gender,phone
+EMP-9001,Demo Employee,demo.employee@example.com,1,Sales Representative,2026-01-15,45000,Active,Female,+1-555-0150
