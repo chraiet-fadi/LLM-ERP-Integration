@@ -1,0 +1,41 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Database (generated locally by seed script)
+*.db
+*.sqlite
+*.sqlite3
+data/erp.db
+
+# Logs / generated artifacts
+data/logs/
+data/reports/
+*.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated exports that should stay local (templates and processed dataset are tracked)
+data/logs/*
+data/reports/*
