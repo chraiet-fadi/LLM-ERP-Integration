@@ -197,7 +197,7 @@ Letting the LLM generate SQL is the simplest approach but has serious weaknesses
 
 ### 6.3 Intent detection and entities
 
-- 28 ordered regex rule groups cover all sample questions and common paraphrases.
+- 26 ordered regex rule groups cover all sample questions and common paraphrases.
 - Specific rules precede general ones (e.g. `out_of_stock_products` before `inventory_summary`; `supplier_performance` before `procurement_summary`; HR salary/attendance/recruitment before generic finance; `monthly_sales_trend` before `sales_summary`).
 - Entity extraction adds filters: region, category, product, supplier, department, result limit and ranking metric.
 - Date parsing supports rolling and calendar periods, anchored to the latest data date.

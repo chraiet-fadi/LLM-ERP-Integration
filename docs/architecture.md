@@ -82,8 +82,8 @@ Streamlit reruns the script on every interaction. To keep navigation fast, `dash
 | `analytics.py` | Pure pandas functions for KPIs, breakdowns, monthly series, stock alerts, receivables aging, HR and procurement metrics, anomaly/decline/overstock detectors; empty-input safe |
 | `business_intelligence.py` | Loads all ERP data once (optional period filter), exposes KPIs, alerts, recent activity and recommendations; single reference date and snapshot semantics |
 | `preprocessing.py` | Inspection, quality score, cleaning, IQR outliers, import schema registry (`IMPORT_SCHEMAS`), validation (columns, types, business rules, duplicates, foreign keys), transactional import, templates |
-| `eda.py` | 18 Plotly figures for the dashboard/assistant, 7 Matplotlib/Seaborn static charts for PDF/notebook, descriptive statistics, EDA summary |
-| `query_engine.py` | Natural-language date parsing, entity extraction (region, category, product, supplier, department, limits, metric), 28 ordered intent rules, `IntentMatch`, `ToolResult`, OpenAI tool schemas (`TOOL_DEFINITIONS`) |
+| `eda.py` | 20 Plotly figures for the dashboard/assistant, 7 Matplotlib/Seaborn static charts for PDF/notebook, descriptive statistics, EDA summary |
+| `query_engine.py` | Natural-language date parsing, entity extraction (region, category, product, supplier, department, limits, metric), 26 ordered intent rules, `IntentMatch`, `ToolResult`, OpenAI tool schemas (`TOOL_DEFINITIONS`) |
 | `tools_base.py` | Toolkit registry, metadata caches, `run()` with parameter sanitisation and error handling, `openai_tools()`, `help` tool |
 | `tools_sales_inventory.py` | Sales tools: `sales_summary`, `top_products`, `sales_by_region`, `monthly_sales_trend`, `top_customers`; inventory tools: `inventory_summary`, `low_stock_products`, `out_of_stock_products`, `restock_recommendations` |
 | `tools_finance_hr.py` | Finance tools: `finance_summary`, `expense_breakdown`, `outstanding_invoices`; HR tools: `hr_summary`, `employees_by_department`, `salary_analysis`, `attendance_summary`, `recruitment_summary` |
@@ -271,7 +271,7 @@ Every tool returns a `ToolResult` containing a Markdown narrative, a structured 
 - **Normalisation:** lowercase, curly-apostrophe normalisation, whitespace collapse.
 - **Date parsing:** rolling windows ("last 6 months", "last 30 days", "trailing 2 quarters"), calendar periods ("this year", "last year", "this/last quarter", "this/last month", "YTD"), explicit periods ("in 2025", "since 2024", "between 2024 and 2025", "Q1 2025", "first quarter of 2025"). Relative periods are anchored to the latest sales date in the database.
 - **Entities:** region (5 values + synonyms), product category (6 values), product (exact or unique keyword match), supplier (full name or unique first token), department (names + HR/support aliases; "IT" requires explicit casing or "IT department"), result limit ("top 3", "5 best"), metric ("units" vs "revenue").
-- **Intent rules:** 28 ordered rule groups (specific → general), each with regex patterns and a confidence. Examples: out-of-stock before inventory; supplier performance before procurement; salary/attendance/recruitment/headcount before generic finance; monthly sales before generic sales.
+- **Intent rules:** 26 ordered rule groups (specific → general), each with regex patterns and a confidence. Examples: out-of-stock before inventory; supplier performance before procurement; salary/attendance/recruitment/headcount before generic finance; monthly sales before generic sales.
 - **Fallback:** unmatched questions return the capabilities message; if conversation history exists, the previous user question is combined with the follow-up and re-matched ("and by region?").
 
 ## 8. Security architecture

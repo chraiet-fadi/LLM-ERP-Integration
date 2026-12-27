@@ -168,7 +168,7 @@ No live provider key was available in the evaluation environment. The online pat
 | Five ERP modules with relational data | Done | 19 tables, 125k synthetic records, FK integrity tests |
 | CSV import with validation and duplicate prevention | Done | `src/preprocessing.py`, Data Management page, 18 tests |
 | Data cleaning, missing/duplicate/outlier detection, quality report | Done | `src/preprocessing.py`, quality report UI, tests |
-| EDA and charts from actual records | Done | `src/eda.py` (18 Plotly + 7 static), notebook, dashboards |
+| EDA and charts from actual records | Done | `src/eda.py` (20 Plotly + 7 static), notebook, dashboards |
 | BI KPIs for all modules | Done | `src/analytics.py`, exact validation tests |
 | Natural-language assistant with verified numbers | Done | 24 tools, 79 assistant tests, verified-data panel |
 | No arbitrary LLM SQL; predefined tools | Done | No SQL tool; unknown-tool test blocks `DROP TABLE` |
