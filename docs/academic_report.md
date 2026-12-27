@@ -158,7 +158,7 @@ Snapshot (inventory, workforce, receivables) versus period-filtered (sales, expe
 
 ### 4.4 AI assistant methodology
 
-**Intent detection.** Questions are normalised and matched against 28 ordered rule groups (specific before general). Entity extraction identifies region, category, product, supplier, department, result limit and metric; a date parser handles rolling periods ("last 6 months"), calendar periods ("this year", "last quarter", "YTD"), explicit years, quarters and ranges. Relative periods are anchored to the latest data date. A follow-up ("and by region?") is combined with the previous question when the standalone question does not match.
+**Intent detection.** Questions are normalised and matched against 26 ordered rule groups (specific before general). Entity extraction identifies region, category, product, supplier, department, result limit and metric; a date parser handles rolling periods ("last 6 months"), calendar periods ("this year", "last quarter", "YTD"), explicit years, quarters and ranges. Relative periods are anchored to the latest data date. A follow-up ("and by region?") is combined with the previous question when the standalone question does not match.
 
 **Validated tools.** Twenty-four tools cover sales, inventory, finance, HR, procurement, cross-module overview, recommendations and help. Each returns a Markdown narrative (offline mode), a structured summary, a table, an optional chart, source tables and follow-ups. Arguments are filtered to each tool's signature; unknown tools are rejected.
 
