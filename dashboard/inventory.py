@@ -95,33 +95,30 @@ def render() -> None:
 
     with tab_position:
         ui.section("Warehouse & category position", "Inventory distribution for the current filters.")
-        col_a, col_b = st.columns([1, 1], gap="medium")
-        with col_a:
-            with st.container(border=True):
-                st.markdown('<div class="section-title-sm">By warehouse</div>', unsafe_allow_html=True)
-                table, config = ui.prepare_table(
-                    by_warehouse,
-                    columns=["warehouse_name", "warehouse_city", "skus", "units", "stock_value", "low_stock_rows", "out_of_stock_rows"],
-                    rename={
-                        "warehouse_name": "Warehouse", "warehouse_city": "City", "skus": "SKUs", "units": "Units",
-                        "stock_value": "Stock value", "low_stock_rows": "Low stock", "out_of_stock_rows": "Out of stock",
-                    },
-                    money_cols=["Stock value"], int_cols=["SKUs", "Units", "Low stock", "Out of stock"],
-                )
-                ui.data_table(table, config, height=300)
-        with col_b:
-            with st.container(border=True):
-                st.markdown('<div class="section-title-sm">By category</div>', unsafe_allow_html=True)
-                table, config = ui.prepare_table(
-                    by_category,
-                    columns=["category", "skus", "units", "stock_value", "retail_value", "low_stock_rows"],
-                    rename={
-                        "category": "Category", "skus": "SKUs", "units": "Units", "stock_value": "Stock value",
-                        "retail_value": "Retail value", "low_stock_rows": "Low stock",
-                    },
-                    money_cols=["Stock value", "Retail value"], int_cols=["SKUs", "Units", "Low stock"],
-                )
-                ui.data_table(table, config, height=300)
+        with st.container(border=True):
+            st.markdown('<div class="section-title-sm">By warehouse</div>', unsafe_allow_html=True)
+            table, config = ui.prepare_table(
+                by_warehouse,
+                columns=["warehouse_name", "warehouse_city", "skus", "units", "stock_value", "low_stock_rows", "out_of_stock_rows"],
+                rename={
+                    "warehouse_name": "Warehouse", "warehouse_city": "City", "skus": "SKUs", "units": "Units",
+                    "stock_value": "Stock value", "low_stock_rows": "Low stock", "out_of_stock_rows": "Out of stock",
+                },
+                money_cols=["Stock value"], int_cols=["SKUs", "Units", "Low stock", "Out of stock"],
+            )
+            ui.data_table(table, config, height=230)
+        with st.container(border=True):
+            st.markdown('<div class="section-title-sm">By category</div>', unsafe_allow_html=True)
+            table, config = ui.prepare_table(
+                by_category,
+                columns=["category", "skus", "units", "stock_value", "retail_value", "low_stock_rows"],
+                rename={
+                    "category": "Category", "skus": "SKUs", "units": "Units", "stock_value": "Stock value",
+                    "retail_value": "Retail value", "low_stock_rows": "Low stock",
+                },
+                money_cols=["Stock value", "Retail value"], int_cols=["SKUs", "Units", "Low stock"],
+            )
+            ui.data_table(table, config, height=260)
 
         ui.section("Product availability", "Search products and review stock levels by warehouse.")
         search = st.text_input("Search product, SKU or warehouse", placeholder="e.g. Monitor, ELC-001, WH-Atlanta", key="inv_search")

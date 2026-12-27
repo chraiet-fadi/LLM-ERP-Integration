@@ -70,14 +70,20 @@ def _fmt_kpi(key: str, value: Any) -> str:
     lc = key.lower()
     if isinstance(value, str):
         return value
+    if "growth" in lc:
+        return pct(value, signed=True)
     if any(token in lc for token in ("pct", "rate", "margin")) or lc.endswith("_rate"):
         return pct(value)
-    if any(token in lc for token in ("revenue", "profit", "value", "amount", "salary", "payroll", "outstanding", "overdue", "opex", "cogs", "aov", "spend", "receivables")):
-        return money(value)
     if "turnover" in lc:
         return f"{float(value):.2f}x"
-    if "days" in lc:
+    if "days" in lc or "lead time" in lc:
         return f"{float(value):.1f} days"
+    if any(token in lc for token in ("revenue", "profit", "value", "amount", "salary", "payroll", "outstanding", "overdue", "opex", "cogs", "aov", "spend", "receivables")):
+        return money(value)
+    if isinstance(value, bool):
+        return "Yes" if value else "No"
+    if isinstance(value, int):
+        return f"{value:,}"
     if isinstance(value, float):
         return f"{value:,.2f}" if not value.is_integer() else f"{value:,.0f}"
     return str(value)

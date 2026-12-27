@@ -11,7 +11,7 @@ from src.formatting import compact_money, money, number, pct
 
 
 def render() -> None:
-    head_left, head_right = st.columns([4.6, 1.35], vertical_alignment="bottom")
+    head_left, head_right = st.columns([4.6, 1.4], vertical_alignment="center")
     with head_left:
         ui.page_header(
             "Workspace / Executive",
@@ -134,13 +134,24 @@ def render() -> None:
     col_alerts, col_recs = st.columns([1.05, 1], gap="medium")
     with col_alerts:
         with st.container(border=True):
-            st.markdown('<div class="section-title-sm">Business alerts</div>', unsafe_allow_html=True)
+            critical_count = sum(1 for a in alerts if str(a.get("severity", "")).lower() in ("critical", "high"))
+            badge_tone = "critical" if critical_count else "low"
+            badge_text = f"{len(alerts)} active" if alerts else "All clear"
+            st.markdown(
+                f'<div class="card-head-row"><div class="section-title-sm" style="margin:0">Business alerts</div>'
+                f'{ui.pill(badge_text, badge_tone)}</div>',
+                unsafe_allow_html=True,
+            )
             ui.alert_list(alerts, limit=5)
             if len(alerts) > 5:
                 st.caption(f"+ {len(alerts) - 5} more alert(s) — see the module pages for details.")
     with col_recs:
         with st.container(border=True):
-            st.markdown('<div class="section-title-sm">Top recommendations</div>', unsafe_allow_html=True)
+            st.markdown(
+                f'<div class="card-head-row"><div class="section-title-sm" style="margin:0">Top recommendations</div>'
+                f'{ui.pill(f"{len(recommendations)} prioritised", "info")}</div>',
+                unsafe_allow_html=True,
+            )
             if recommendations:
                 for index, rec in enumerate(recommendations, start=1):
                     ui.rec_card(rec, index=index)

@@ -122,6 +122,16 @@ def test_pdf_report_for_full_dataset(full_engine):
     assert pdf.count(b"/Type /Page") >= 4
 
 
+def test_fmt_kpi_growth_integers_and_lead_time():
+    from src.report_generator import _fmt_kpi
+
+    assert _fmt_kpi("Revenue growth vs prior 12m", 7.2) == "+7.2%"
+    assert _fmt_kpi("Revenue growth vs prior 12m", -3.45) == "-3.5%"
+    assert _fmt_kpi("Total orders", 13673) == "13,673"
+    assert _fmt_kpi("Average lead time", 18.2) == "18.2 days"
+    assert _fmt_kpi("Total revenue", 48174579) == "$48,174,579"
+
+
 def test_save_pdf_report(tmp_path, monkeypatch):
     monkeypatch.setenv("DATA_DIR", str(tmp_path))
     payload = b"%PDF-1.4\n% test report"

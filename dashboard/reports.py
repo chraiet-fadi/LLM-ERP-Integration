@@ -33,7 +33,7 @@ def render() -> None:
     with st.container(border=True):
         st.markdown('<div class="section-title-sm">Report builder</div>', unsafe_allow_html=True)
         start, end, period_label = ui.date_range_selector("reports", min_date, max_date, default="All time")
-        cols = st.columns([1.1, 1.7, 1, 1], vertical_alignment="bottom")
+        cols = st.columns([1.05, 1.65, 1.0, 0.85, 1.05], vertical_alignment="bottom")
         with cols[0]:
             department = st.selectbox("Department", DEPARTMENTS, key="report_department")
         with cols[1]:
@@ -42,7 +42,8 @@ def render() -> None:
             include_recommendations = st.checkbox("Include recommendations", value=True, key="report_include_recs")
         with cols[3]:
             include_charts = st.checkbox("Include charts", value=True, key="report_include_charts")
-        generate = st.button("Generate PDF report", type="primary", key="report_generate")
+        with cols[4]:
+            generate = st.button("Generate PDF report", type="primary", width="stretch", key="report_generate")
 
     bi = get_bi(start, end)
 
@@ -83,7 +84,7 @@ def render() -> None:
     summary = generate_executive_summary(bi, include_recommendations=include_recommendations)
     summary_col, kpi_col = st.columns([1.75, 1], gap="medium")
     with summary_col:
-        with st.container(border=True):
+        with st.container(border=True, key="report_summary_card"):
             st.markdown(summary)
             st.download_button(
                 "Download executive summary (Markdown)", data=export_markdown(summary),

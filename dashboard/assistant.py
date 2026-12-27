@@ -132,12 +132,15 @@ def _render_message(message: dict[str, Any], message_index: int) -> None:
         suggestions = message.get("suggestions") or []
         if suggestions:
             st.markdown('<div class="suggestion-label">Suggested follow-ups</div>', unsafe_allow_html=True)
-            cols = st.columns(min(len(suggestions), 4))
-            for column, suggestion in zip(cols, suggestions[:4]):
-                with column:
-                    if st.button(suggestion, key=f"chat_sugg_{message_index}_{suggestion[:24]}", width="stretch"):
-                        st.session_state["pending_question"] = suggestion
-                        st.rerun()
+            visible = suggestions[:4]
+            for start in range(0, len(visible), 2):
+                row_items = visible[start:start + 2]
+                cols = st.columns(2, gap="small")
+                for column, suggestion in zip(cols, row_items):
+                    with column:
+                        if st.button(suggestion, key=f"chat_sugg_{message_index}_{suggestion[:24]}", width="stretch"):
+                            st.session_state["pending_question"] = suggestion
+                            st.rerun()
 
 
 def render() -> None:
@@ -151,7 +154,7 @@ def render() -> None:
         st.session_state["pending_question"] = str(auto_question)
         st.rerun()
 
-    head_left, head_right = st.columns([4.4, 1.5], vertical_alignment="bottom")
+    head_left, head_right = st.columns([4.4, 1.5], vertical_alignment="center")
     with head_left:
         ui.page_header(
             "Intelligence / AI Assistant",
@@ -160,7 +163,7 @@ def render() -> None:
         )
     with head_right:
         tone = "online" if status["llm_available"] else "demo"
-        st.markdown(f'<div style="text-align:right;padding-bottom:1.3rem">{ui.pill(status["label"], tone)}</div>', unsafe_allow_html=True)
+        st.markdown(f'<div style="text-align:right">{ui.pill(status["label"], tone)}</div>', unsafe_allow_html=True)
 
     if status["llm_available"]:
         ui.insight(

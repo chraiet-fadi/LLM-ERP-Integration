@@ -38,36 +38,115 @@ PAYMENT_COLORS = {"Paid": EMERALD, "Partially Paid": AMBER, "Unpaid": SKY, "Over
 FONT_FAMILY = "Inter, system-ui, -apple-system, Segoe UI, sans-serif"
 
 
-def _layout(fig: go.Figure, title: str | None = None, height: int = 340, legend: bool = True) -> go.Figure:
+def _hbar_left_margin(labels: Any, minimum: int = 115, maximum: int = 215) -> int:
+    try:
+        max_len = max((len(str(label)) for label in labels if label is not None), default=10)
+    except Exception:
+        max_len = 12
+    return int(max(minimum, min(maximum, max_len * 7.2 + 22)))
+
+
+def _money_tick_vals(series_list: list[Any], n_ticks: int = 5) -> tuple[list[float], list[str]] | None:
+    """Compute clean compact currency tick positions and labels (e.g. $0, $400K, $1.2M)."""
+    values: list[float] = []
+    for series in series_list:
+        if series is None:
+            continue
+        arr = pd.to_numeric(pd.Series(series), errors="coerce").dropna()
+        if not arr.empty:
+            values.extend([float(arr.min()), float(arr.max())])
+    if not values:
+        return None
+    low = min(0.0, min(values))
+    high = max(values)
+    if high <= low:
+        return None
+    span = high - low
+    raw_step = span / max(1, n_ticks - 1)
+    magnitude = 10 ** np.floor(np.log10(raw_step))
+    residual = raw_step / magnitude
+    if residual <= 1.0:
+        nice_step = 1.0 * magnitude
+    elif residual <= 2.0:
+        nice_step = 2.0 * magnitude
+    elif residual <= 2.5:
+        nice_step = 2.5 * magnitude
+    elif residual <= 5.0:
+        nice_step = 5.0 * magnitude
+    else:
+        nice_step = 10.0 * magnitude
+    start = np.floor(low / nice_step) * nice_step
+    end = np.ceil(high / nice_step) * nice_step
+    ticks = np.arange(start, end + nice_step * 0.5, nice_step).tolist()
+    labels = []
+    for v in ticks:
+        if abs(v) < 1e-6:
+            labels.append("$0")
+        elif abs(v) >= 1_000_000:
+            labels.append(f"-${abs(v) / 1_000_000:.1f}M" if v < 0 else f"${v / 1_000_000:.1f}M")
+        elif abs(v) >= 1_000:
+            labels.append(f"-${abs(v) / 1_000:.0f}K" if v < 0 else f"${v / 1_000:.0f}K")
+        else:
+            labels.append(f"-${abs(v):.0f}" if v < 0 else f"${v:.0f}")
+    return ticks, labels
+
+
+def _layout(
+    fig: go.Figure,
+    title: str | None = None,
+    height: int = 350,
+    legend: bool = True,
+    margin: dict[str, int] | None = None,
+) -> go.Figure:
+    default_margin = dict(l=54, r=20, t=52 if title else 28, b=42)
     layout: dict[str, Any] = dict(
         height=height,
-        margin=dict(l=10, r=10, t=54 if title else 22, b=10),
+        margin=margin if margin is not None else default_margin,
         font=dict(family=FONT_FAMILY, size=12, color="#334155"),
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
-        hoverlabel=dict(bgcolor="white", font_size=12, font_family=FONT_FAMILY, bordercolor="#E2E8F0"),
+        hoverlabel=dict(bgcolor="#0F172A", font_size=12, font_family=FONT_FAMILY, font_color="#F8FAFC", bordercolor="#0F172A"),
         showlegend=legend,
+        barcornerradius=6,
     )
     if title:
         layout["title"] = dict(text=title, x=0, xanchor="left", font=dict(size=15, color="#0F172A", family=FONT_FAMILY))
     fig.update_layout(**layout)
     if legend:
-        fig.update_layout(legend=dict(orientation="h", yanchor="bottom", y=1.02, xanchor="right", x=1, title=None, font=dict(size=11)))
-    fig.update_xaxes(showgrid=False, linecolor="#E2E8F0", tickfont=dict(size=11))
-    fig.update_yaxes(gridcolor="#EEF2F7", zeroline=False, linecolor="#E2E8F0", tickfont=dict(size=11))
+        fig.update_layout(legend=dict(
+            orientation="h", yanchor="bottom", y=1.03, xanchor="right", x=1,
+            title=None, font=dict(size=11, color="#475569"), bgcolor="rgba(0,0,0,0)",
+        ))
+    fig.update_xaxes(
+        showgrid=False, linecolor="#E2E8F0", linewidth=1,
+        tickfont=dict(size=11, color="#64748B"), automargin=True,
+    )
+    fig.update_yaxes(
+        gridcolor="#EDF2F7", gridwidth=1, zeroline=False, linecolor="rgba(0,0,0,0)",
+        tickfont=dict(size=11, color="#64748B"), automargin=True,
+    )
     return fig
 
 
-def _empty_figure(message: str = "No data available for the selected filters", height: int = 320) -> go.Figure:
+def _empty_figure(message: str = "No data available for the selected filters", height: int = 340) -> go.Figure:
     fig = go.Figure()
     fig.add_annotation(text=message, x=0.5, y=0.5, xref="paper", yref="paper", showarrow=False, font=dict(size=13, color="#94A3B8", family=FONT_FAMILY))
     fig.update_xaxes(visible=False)
     fig.update_yaxes(visible=False)
-    fig.update_layout(height=height, margin=dict(l=10, r=10, t=10, b=10), paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
+    fig.update_layout(height=height, margin=dict(l=16, r=16, t=16, b=16), paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
     return fig
 
 
-def _donut(df: pd.DataFrame, names: str, values: str, title: str, colors: list[str] | dict[str, str] | None = None, height: int = 340, money: bool = True) -> go.Figure:
+def _donut(
+    df: pd.DataFrame,
+    names: str,
+    values: str,
+    title: str,
+    colors: list[str] | dict[str, str] | None = None,
+    height: int = 360,
+    money: bool = True,
+    center_label: str | None = "Total",
+) -> go.Figure:
     if df is None or df.empty:
         return _empty_figure(height=height)
     color_arg: Any = None
@@ -77,18 +156,34 @@ def _donut(df: pd.DataFrame, names: str, values: str, title: str, colors: list[s
     else:
         color_map = None
     fig = px.pie(
-        df, names=names, values=values, hole=0.62,
+        df, names=names, values=values, hole=0.64,
         color=color_arg, color_discrete_map=color_map, color_discrete_sequence=None if color_map else (colors or CHART_COLORS),
     )
     value_format = "%{value:$,.0f}" if money else "%{value:,.0f}"
     fig.update_traces(
-        textposition="inside", textinfo="percent",
+        textposition="inside", textinfo="percent", insidetextorientation="horizontal",
         hovertemplate="<b>%{label}</b><br>" + value_format + " (%{percent})<extra></extra>",
-        marker=dict(line=dict(color="white", width=2)),
-        textfont=dict(size=11, color="white"),
+        marker=dict(line=dict(color="white", width=2.5)),
+        textfont=dict(size=11, color="white", family=FONT_FAMILY),
     )
-    _layout(fig, title, height, legend=True)
-    fig.update_layout(legend=dict(orientation="v", yanchor="middle", y=0.5, xanchor="left", x=1.0, title=None, font=dict(size=11)))
+    total_val = float(pd.to_numeric(df[values], errors="coerce").fillna(0).sum())
+    if center_label:
+        formatted_total = compact_money(total_val) if money else f"{total_val:,.0f}"
+        fig.add_annotation(
+            text=f"<b>{formatted_total}</b><br><span style='font-size:10px;color:#64748B'>{center_label}</span>",
+            x=0.5, y=0.5, xref="paper", yref="paper", showarrow=False,
+            font=dict(size=16, color="#0F172A", family=FONT_FAMILY), align="center",
+        )
+    _layout(
+        fig, title, height, legend=True,
+        margin=dict(l=12, r=12, t=44 if title else 16, b=16),
+    )
+    fig.update_layout(
+        legend=dict(
+            orientation="h", yanchor="top", y=-0.04, xanchor="center", x=0.5,
+            title=None, font=dict(size=11, color="#475569"), bgcolor="rgba(0,0,0,0)",
+        )
+    )
     return fig
 
 
@@ -97,207 +192,225 @@ def _donut(df: pd.DataFrame, names: str, values: str, title: str, colors: list[s
 # ---------------------------------------------------------------------------
 def fig_sales_trend(monthly: pd.DataFrame, title: str = "Revenue and order volume") -> go.Figure:
     if monthly is None or monthly.empty:
-        return _empty_figure()
+        return _empty_figure(height=360)
     fig = make_subplots(specs=[[{"secondary_y": True}]])
     fig.add_trace(go.Bar(
         x=monthly["month_start"], y=monthly["orders"], name="Orders",
-        marker_color="#C7D2FE", hovertemplate="%{x|%b %Y}<br>Orders: %{y:,.0f}<extra></extra>",
+        marker_color="#C7D2FE", marker_line_width=0, opacity=0.85,
+        hovertemplate="%{x|%b %Y}<br>Orders: %{y:,.0f}<extra></extra>",
     ), secondary_y=True)
     fig.add_trace(go.Scatter(
         x=monthly["month_start"], y=monthly["revenue"], name="Revenue", mode="lines+markers",
-        line=dict(color=INDIGO, width=3), marker=dict(size=5, color=INDIGO),
+        line=dict(color=INDIGO, width=3, shape="spline", smoothing=0.5),
+        marker=dict(size=6, color=INDIGO, line=dict(color="white", width=1.5)),
         fill="tozeroy", fillcolor="rgba(79,70,229,0.08)",
         hovertemplate="%{x|%b %Y}<br>Revenue: $%{y:,.0f}<extra></extra>",
     ), secondary_y=False)
-    _layout(fig, title, 350)
-    fig.update_yaxes(tickprefix="$", tickformat=",.0f", secondary_y=False)
-    fig.update_yaxes(showgrid=False, tickformat=",.0f", title_text="Orders", secondary_y=True, rangemode="tozero")
+    _layout(fig, title, 360, margin=dict(l=64, r=58, t=52 if title else 34, b=44))
+    ticks = _money_tick_vals([monthly["revenue"]])
+    if ticks:
+        fig.update_yaxes(tickvals=ticks[0], ticktext=ticks[1], secondary_y=False, rangemode="tozero")
+    else:
+        fig.update_yaxes(tickprefix="$", tickformat=",.0f", secondary_y=False)
+    fig.update_yaxes(
+        showgrid=False, tickformat=",.0f", title_text="Orders", title_standoff=10,
+        title_font=dict(size=11, color="#64748B"), secondary_y=True, rangemode="tozero",
+    )
+    fig.update_xaxes(tickformat="%b %Y", dtick="M2", tickangle=0, showgrid=False)
     return fig
 
 
 def fig_revenue_profit_trend(finance: pd.DataFrame, title: str = "Revenue, operating expenses and net profit") -> go.Figure:
     if finance is None or finance.empty:
-        return _empty_figure()
+        return _empty_figure(height=360)
     fig = go.Figure()
     fig.add_trace(go.Bar(
-        x=finance["month_start"], y=finance["revenue"], name="Revenue", marker_color="#C7D2FE",
+        x=finance["month_start"], y=finance["revenue"], name="Revenue", marker_color="#A5B4FC",
         hovertemplate="%{x|%b %Y}<br>Revenue: $%{y:,.0f}<extra></extra>",
     ))
     fig.add_trace(go.Bar(
-        x=finance["month_start"], y=finance["opex"], name="Operating expenses", marker_color="#FDE68A",
+        x=finance["month_start"], y=finance["opex"], name="Operating expenses", marker_color="#FCD34D",
         hovertemplate="%{x|%b %Y}<br>Operating expenses: $%{y:,.0f}<extra></extra>",
     ))
     fig.add_trace(go.Scatter(
         x=finance["month_start"], y=finance["net_profit"], name="Net profit", mode="lines+markers",
-        line=dict(color=EMERALD, width=3), marker=dict(size=5),
+        line=dict(color=EMERALD, width=3, shape="spline", smoothing=0.4),
+        marker=dict(size=6, color=EMERALD, line=dict(color="white", width=1.5)),
         hovertemplate="%{x|%b %Y}<br>Net profit: $%{y:,.0f}<extra></extra>",
     ))
-    _layout(fig, title, 350)
-    fig.update_layout(barmode="group", bargap=0.25)
-    fig.update_yaxes(tickprefix="$", tickformat=",.0f")
+    _layout(fig, title, 360, margin=dict(l=64, r=20, t=52 if title else 34, b=44))
+    fig.update_layout(barmode="group", bargap=0.28, bargroupgap=0.08)
+    ticks = _money_tick_vals([finance["revenue"], finance["opex"], finance["net_profit"]])
+    if ticks:
+        fig.update_yaxes(tickvals=ticks[0], ticktext=ticks[1])
+    else:
+        fig.update_yaxes(tickprefix="$", tickformat=",.0f")
+    fig.update_xaxes(tickformat="%b %Y", dtick="M2", tickangle=0, showgrid=False)
     return fig
 
 
 def fig_revenue_by_region(region_df: pd.DataFrame, title: str = "Revenue by region") -> go.Figure:
-    return _donut(region_df, "region", "revenue", title, colors=CHART_COLORS)
+    return _donut(region_df, "region", "revenue", title, colors=CHART_COLORS, height=360, center_label="Total revenue")
 
 
 def fig_category_bar(category_df: pd.DataFrame, title: str = "Revenue by product category") -> go.Figure:
     if category_df is None or category_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=350)
     data = category_df.sort_values("revenue", ascending=True).copy()
     data["label"] = data["revenue"].map(compact_money)
+    left_m = _hbar_left_margin(data["category"], minimum=115, maximum=180)
     fig = px.bar(
         data, x="revenue", y="category", orientation="h", text="label",
         color="category", color_discrete_sequence=CHART_COLORS,
-        hover_data={"revenue": ":$,.0f", "units": ":,.0f", "margin_pct": ":.1f"},
+        hover_data={"revenue": ":$,.0f", "units": ":,.0f", "margin_pct": ":.1f", "category": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, 340, legend=False)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None)
-    fig.update_layout(margin=dict(l=10, r=60, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    _layout(fig, title, 350, legend=False, margin=dict(l=left_m, r=68, t=48 if title else 18, b=18))
+    fig.update_xaxes(visible=False, range=[0, float(data["revenue"].max()) * 1.24])
+    fig.update_yaxes(title=None, tickfont=dict(size=11.5, color="#334155"), automargin=True)
     return fig
 
 
 def fig_top_products(product_df: pd.DataFrame, title: str = "Top products by revenue", value_col: str = "revenue") -> go.Figure:
     if product_df is None or product_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=350)
     data = product_df.sort_values(value_col, ascending=True).copy()
     if value_col == "revenue":
         data["label"] = data["revenue"].map(compact_money)
     else:
         data["label"] = data[value_col].map(lambda value: f"{value:,.0f}")
+    left_m = _hbar_left_margin(data["product_name"], minimum=150, maximum=225)
     fig = px.bar(
         data, x=value_col, y="product_name", orientation="h", text="label",
         color="category", color_discrete_sequence=CHART_COLORS,
         hover_data={"revenue": ":$,.0f", "units": ":,.0f", "margin_pct": ":.1f", "product_name": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, max(300, 34 * len(data) + 80), legend=False)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None, tickfont=dict(size=11))
-    fig.update_layout(margin=dict(l=10, r=70, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    height = max(350, 32 * len(data) + 46)
+    _layout(fig, title, height, legend=False, margin=dict(l=left_m, r=68, t=48 if title else 18, b=18))
+    fig.update_xaxes(visible=False, range=[0, float(data[value_col].max()) * 1.24])
+    fig.update_yaxes(title=None, tickfont=dict(size=11, color="#334155"), automargin=True)
     return fig
 
 
 def fig_top_customers(customer_df: pd.DataFrame, title: str = "Top customers by revenue") -> go.Figure:
     if customer_df is None or customer_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=360)
     data = customer_df.sort_values("revenue", ascending=True).copy()
     data["label"] = data["revenue"].map(compact_money)
+    left_m = _hbar_left_margin(data["customer_name"], minimum=150, maximum=225)
     fig = px.bar(
         data, x="revenue", y="customer_name", orientation="h", text="label",
         color="region", color_discrete_sequence=CHART_COLORS,
         hover_data={"revenue": ":$,.0f", "orders": ":,.0f", "aov": ":$,.0f", "customer_name": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, max(300, 34 * len(data) + 80), legend=True)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None, tickfont=dict(size=11))
-    fig.update_layout(margin=dict(l=10, r=70, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    height = max(360, 34 * len(data) + 64)
+    _layout(fig, title, height, legend=True, margin=dict(l=left_m, r=68, t=48 if title else 34, b=18))
+    fig.update_xaxes(visible=False, range=[0, float(data["revenue"].max()) * 1.24])
+    fig.update_yaxes(title=None, tickfont=dict(size=11, color="#334155"), automargin=True)
     return fig
 
 
 def fig_inventory_warehouse(wh_df: pd.DataFrame, title: str = "Inventory value by warehouse") -> go.Figure:
     if wh_df is None or wh_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=350)
     data = wh_df.sort_values("stock_value", ascending=True).copy()
     data["label"] = data["stock_value"].map(compact_money)
+    left_m = _hbar_left_margin(data["warehouse_name"], minimum=120, maximum=180)
     fig = px.bar(
         data, x="stock_value", y="warehouse_name", orientation="h", text="label",
         color="warehouse_name", color_discrete_sequence=CHART_COLORS,
         hover_data={"stock_value": ":$,.0f", "units": ":,.0f", "skus": ":,.0f", "warehouse_name": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, 320, legend=False)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None)
-    fig.update_layout(margin=dict(l=10, r=70, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    _layout(fig, title, 350, legend=False, margin=dict(l=left_m, r=68, t=48 if title else 18, b=18))
+    fig.update_xaxes(visible=False, range=[0, float(data["stock_value"].max()) * 1.24])
+    fig.update_yaxes(title=None, tickfont=dict(size=11.5, color="#334155"), automargin=True)
     return fig
 
 
 def fig_inventory_status(inventory_df: pd.DataFrame, title: str = "Stock health by warehouse record") -> go.Figure:
     if inventory_df is None or inventory_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=350)
     counts = inventory_df["stock_status"].value_counts().reset_index()
     counts.columns = ["stock_status", "records"]
     order = ["Healthy", "Low Stock", "Out of Stock"]
     counts["_order"] = counts["stock_status"].map({name: i for i, name in enumerate(order)})
     counts = counts.sort_values("_order")
-    return _donut(counts, "stock_status", "records", title, colors=STATUS_COLORS, money=False)
+    return _donut(counts, "stock_status", "records", title, colors=STATUS_COLORS, height=350, money=False, center_label="Records")
 
 
 def fig_expense_breakdown(expense_df: pd.DataFrame, title: str = "Operating expenses by category") -> go.Figure:
     if expense_df is None or expense_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=350)
     data = expense_df.head(10).sort_values("amount", ascending=True).copy()
     data["label"] = data["amount"].map(compact_money)
+    left_m = _hbar_left_margin(data["category"], minimum=130, maximum=210)
     fig = px.bar(
         data, x="amount", y="category", orientation="h", text="label",
         color="category", color_discrete_sequence=CHART_COLORS,
         hover_data={"amount": ":$,.0f", "share_pct": ":.1f", "category": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, max(300, 34 * len(data) + 80), legend=False)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None)
-    fig.update_layout(margin=dict(l=10, r=70, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    _layout(fig, title, 350, legend=False, margin=dict(l=left_m, r=68, t=48 if title else 18, b=18))
+    fig.update_xaxes(visible=False, range=[0, float(data["amount"].max()) * 1.24])
+    fig.update_yaxes(title=None, tickfont=dict(size=11, color="#334155"), automargin=True)
     return fig
 
 
 def fig_payment_status(status_df: pd.DataFrame, title: str = "Invoice status (amount)") -> go.Figure:
     if status_df is None or status_df.empty:
-        return _empty_figure()
-    return _donut(status_df, "status", "amount", title, colors=PAYMENT_COLORS, money=True)
+        return _empty_figure(height=350)
+    return _donut(status_df, "status", "amount", title, colors=PAYMENT_COLORS, height=350, money=True, center_label="Invoiced")
 
 
 def fig_headcount(dept_df: pd.DataFrame, title: str = "Employees by department") -> go.Figure:
     if dept_df is None or dept_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=350)
     data = dept_df.sort_values("headcount", ascending=True).copy()
     data["label"] = data["headcount"].map(lambda value: f"{value:,.0f}")
+    left_m = _hbar_left_margin(data["department_name"], minimum=125, maximum=190)
     fig = px.bar(
         data, x="headcount", y="department_name", orientation="h", text="label",
         color="department_name", color_discrete_sequence=CHART_COLORS,
         hover_data={"headcount": ":,.0f", "avg_salary": ":$,.0f", "department_name": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, 340, legend=False)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None)
-    fig.update_layout(margin=dict(l=10, r=50, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    _layout(fig, title, 350, legend=False, margin=dict(l=left_m, r=50, t=48 if title else 18, b=18))
+    fig.update_xaxes(visible=False, range=[0, float(data["headcount"].max()) * 1.22])
+    fig.update_yaxes(title=None, tickfont=dict(size=11.5, color="#334155"), automargin=True)
     return fig
 
 
 def fig_salary_by_department(dept_df: pd.DataFrame, title: str = "Average salary by department") -> go.Figure:
     if dept_df is None or dept_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=350)
     data = dept_df.sort_values("avg_salary", ascending=True).copy()
     data["label"] = data["avg_salary"].map(compact_money)
+    left_m = _hbar_left_margin(data["department_name"], minimum=125, maximum=190)
     fig = px.bar(
         data, x="avg_salary", y="department_name", orientation="h", text="label",
         color="department_name", color_discrete_sequence=CHART_COLORS,
         hover_data={"avg_salary": ":$,.0f", "headcount": ":,.0f", "department_name": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, 340, legend=False)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None)
-    fig.update_layout(margin=dict(l=10, r=70, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    _layout(fig, title, 350, legend=False, margin=dict(l=left_m, r=68, t=48 if title else 18, b=18))
+    fig.update_xaxes(visible=False, range=[0, float(data["avg_salary"].max()) * 1.24])
+    fig.update_yaxes(title=None, tickfont=dict(size=11.5, color="#334155"), automargin=True)
     return fig
 
 
 def fig_attendance_status(status_df: pd.DataFrame, title: str = "Attendance records by status") -> go.Figure:
     if status_df is None or status_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=340)
     colors = {"Present": EMERALD, "Remote": SKY, "Leave": AMBER, "Absent": ROSE}
-    return _donut(status_df, "status", "records", title, colors=colors, money=False)
+    return _donut(status_df, "status", "records", title, colors=colors, height=340, money=False, center_label="Records")
 
 
 def fig_procurement_trend(monthly_po: pd.DataFrame, title: str = "Purchase spend and order volume") -> go.Figure:
     if monthly_po is None or monthly_po.empty:
-        return _empty_figure()
+        return _empty_figure(height=360)
     fig = make_subplots(specs=[[{"secondary_y": True}]])
     fig.add_trace(go.Bar(
         x=monthly_po["month_start"], y=monthly_po["spend"], name="Purchase spend", marker_color="#BAE6FD",
@@ -305,32 +418,44 @@ def fig_procurement_trend(monthly_po: pd.DataFrame, title: str = "Purchase spend
     ), secondary_y=False)
     fig.add_trace(go.Scatter(
         x=monthly_po["month_start"], y=monthly_po["orders"], name="Purchase orders", mode="lines+markers",
-        line=dict(color=SKY, width=3), marker=dict(size=5),
+        line=dict(color=SKY, width=2.5), marker=dict(size=5, color=SKY, line=dict(color="white", width=1)),
         hovertemplate="%{x|%b %Y}<br>Orders: %{y:,.0f}<extra></extra>",
     ), secondary_y=True)
-    _layout(fig, title, 340)
-    fig.update_yaxes(tickprefix="$", tickformat=",.0f", secondary_y=False)
-    fig.update_yaxes(showgrid=False, tickformat=",.0f", title_text="Orders", secondary_y=True, rangemode="tozero")
+    _layout(fig, title, 360, margin=dict(l=62, r=58, t=52 if title else 34, b=44))
+    ticks = _money_tick_vals([monthly_po["spend"]])
+    if ticks:
+        fig.update_yaxes(tickvals=ticks[0], ticktext=ticks[1], secondary_y=False, rangemode="tozero")
+    else:
+        fig.update_yaxes(tickprefix="$", tickformat=",.0f", secondary_y=False)
+    fig.update_yaxes(
+        showgrid=False, tickformat=",.0f", title_text="Orders", title_standoff=10,
+        title_font=dict(size=11, color="#64748B"), secondary_y=True, rangemode="tozero",
+    )
+    fig.update_xaxes(showgrid=False, tickangle=0)
     return fig
 
 
 def fig_supplier_performance(perf_df: pd.DataFrame, title: str = "Supplier performance: rating vs on-time delivery") -> go.Figure:
     if perf_df is None or perf_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=400)
     data = perf_df.dropna(subset=["on_time_rate_pct"]).copy()
     if data.empty:
-        return _empty_figure("No received purchase orders yet to measure on-time delivery")
+        return _empty_figure("No received purchase orders yet to measure on-time delivery", height=400)
     grade_colors = {"A": EMERALD, "B": SKY, "C": AMBER, "D": ROSE}
     fig = px.scatter(
         data, x="on_time_rate_pct", y="rating", size="total_spend", color="grade",
         hover_name="supplier_name", color_discrete_map=grade_colors,
         hover_data={"performance_score": ":.1f", "po_count": True, "on_time_rate_pct": ":.1f", "rating": ":.1f", "total_spend": ":$,.0f"},
-        size_max=46, labels={"on_time_rate_pct": "On-time delivery (%)", "rating": "Quality rating (1-5)"},
+        size_max=42, labels={"on_time_rate_pct": "On-time delivery (%)", "rating": "Quality rating (1–5)"},
     )
-    fig.update_traces(marker=dict(line=dict(width=1.5, color="white")))
-    _layout(fig, title, 360)
-    fig.update_xaxes(range=[0, 105], ticksuffix="%")
-    fig.update_yaxes(range=[2, 5.2])
+    fig.update_traces(marker=dict(line=dict(width=1.5, color="white"), opacity=0.88))
+    _layout(fig, title, 400, margin=dict(l=68, r=24, t=52 if title else 34, b=54))
+    avg_on_time = float(data["on_time_rate_pct"].mean())
+    avg_rating = float(data["rating"].mean())
+    fig.add_vline(x=avg_on_time, line_dash="dot", line_color="#CBD5E1", line_width=1.2)
+    fig.add_hline(y=avg_rating, line_dash="dot", line_color="#CBD5E1", line_width=1.2)
+    fig.update_xaxes(range=[0, 105], ticksuffix="%", title_standoff=10, title_font=dict(size=11.5, color="#475569"), automargin=True)
+    fig.update_yaxes(range=[2.0, 5.25], dtick=0.5, tickformat=".1f", title_standoff=12, title_font=dict(size=11.5, color="#475569"), automargin=True)
     return fig
 
 
@@ -339,8 +464,8 @@ def fig_revenue_distribution(order_totals: pd.DataFrame, title: str = "Order val
         return _empty_figure()
     fig = px.histogram(order_totals, x="order_total", nbins=40, color_discrete_sequence=[INDIGO], labels={"order_total": "Order value (USD)"})
     fig.update_traces(marker_line_width=0, opacity=0.85, hovertemplate="$%{x:,.0f}<br>Orders: %{y:,.0f}<extra></extra>")
-    _layout(fig, title, 320, legend=False)
-    fig.update_yaxes(title_text="Orders")
+    _layout(fig, title, 320, legend=False, margin=dict(l=58, r=20, t=48 if title else 24, b=48))
+    fig.update_yaxes(title_text="Orders", title_standoff=10)
     return fig
 
 
@@ -350,10 +475,10 @@ def fig_correlation_heatmap(corr: pd.DataFrame, title: str = "Correlation betwee
     labels = {"revenue": "Revenue", "gross_profit": "Gross profit", "opex": "Operating expenses", "net_profit": "Net profit", "orders": "Orders"}
     display = corr.rename(index=labels, columns=labels)
     fig = px.imshow(display, text_auto=".2f", color_continuous_scale=["#FEF2F2", "#EEF2FF", "#4F46E5"], zmin=-1, zmax=1, aspect="auto")
-    _layout(fig, title, 360, legend=False)
+    _layout(fig, title, 360, legend=False, margin=dict(l=120, r=24, t=48 if title else 24, b=48))
     fig.update_coloraxes(showscale=False)
-    fig.update_xaxes(showgrid=False)
-    fig.update_yaxes(showgrid=False)
+    fig.update_xaxes(showgrid=False, automargin=True)
+    fig.update_yaxes(showgrid=False, automargin=True)
     return fig
 
 
@@ -624,38 +749,41 @@ def save_static_charts(bi: BusinessIntelligence, out_dir: str | Path) -> dict[st
 def fig_recruitment_status(df: pd.DataFrame, title: str = "Recruitment campaigns by status") -> go.Figure:
     """Simple bar chart of recruitment campaigns by status."""
     if df is None or df.empty:
-        return _empty_figure()
+        return _empty_figure(height=340)
+    status_colors = {"Closed": "#6366F1", "On Hold": AMBER, "Open": EMERALD}
+    colors = [status_colors.get(str(status), VIOLET) for status in df["status"]]
     fig = go.Figure(go.Bar(
         x=df["status"], y=df["roles"], text=df["roles"].astype(int), textposition="outside",
-        marker_color=VIOLET, cliponaxis=False, hovertemplate="<b>%{x}</b><br>%{y:,.0f} role(s)<extra></extra>",
+        marker_color=colors, cliponaxis=False, width=0.52,
+        hovertemplate="<b>%{x}</b><br>%{y:,.0f} campaign(s)<extra></extra>",
     ))
-    _layout(fig, title, 300, legend=False)
-    fig.update_yaxes(visible=False)
-    fig.update_layout(margin=dict(l=10, r=10, t=24, b=10))
+    _layout(fig, title, 340, legend=False, margin=dict(l=24, r=24, t=44 if title else 28, b=44))
+    fig.update_yaxes(visible=False, range=[0, float(df["roles"].max()) * 1.25])
+    fig.update_xaxes(showgrid=False, linecolor="#E2E8F0", tickfont=dict(size=12, color="#334155"), automargin=True)
     return fig
 
 
 def fig_po_status(df: pd.DataFrame, title: str = "Purchase orders by status (value)") -> go.Figure:
     """Donut of purchase order value by status."""
     colors = {"Received": EMERALD, "Approved": SKY, "Pending": AMBER, "Delayed": ROSE, "Cancelled": SLATE}
-    return _donut(df, "status", "amount", title, colors=colors, money=True)
+    return _donut(df, "status", "amount", title, colors=colors, height=360, money=True, center_label="Total value")
 
 
 def fig_supplier_scores(perf_df: pd.DataFrame, title: str = "Supplier performance scores") -> go.Figure:
     """Horizontal bar chart of composite supplier performance scores."""
     if perf_df is None or perf_df.empty:
-        return _empty_figure()
+        return _empty_figure(height=400)
     data = perf_df.head(10).sort_values("performance_score", ascending=True).copy()
     data["label"] = data["performance_score"].map(lambda value: f"{float(value):.0f}")
     grade_colors = {"A": EMERALD, "B": SKY, "C": AMBER, "D": ROSE}
+    left_m = _hbar_left_margin(data["supplier_name"], minimum=135, maximum=210)
     fig = px.bar(
         data, x="performance_score", y="supplier_name", orientation="h", text="label",
         color="grade", color_discrete_map=grade_colors,
         hover_data={"performance_score": ":.1f", "rating": ":.1f", "on_time_rate_pct": ":.1f", "supplier_name": False},
     )
-    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#475569"))
-    _layout(fig, title, max(300, 34 * len(data) + 80), legend=True)
-    fig.update_xaxes(visible=False)
-    fig.update_yaxes(title=None)
-    fig.update_layout(margin=dict(l=10, r=50, t=54, b=10))
+    fig.update_traces(textposition="outside", cliponaxis=False, textfont=dict(size=11, color="#334155", family=FONT_FAMILY))
+    _layout(fig, title, 400, legend=True, margin=dict(l=left_m, r=48, t=52 if title else 34, b=20))
+    fig.update_xaxes(visible=False, range=[0, 112])
+    fig.update_yaxes(title=None, tickfont=dict(size=11, color="#334155"), automargin=True)
     return fig

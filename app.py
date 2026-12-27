@@ -75,20 +75,20 @@ def _bootstrap_workspace() -> dict:
 
 
 def _login_page() -> None:
-    left, right = st.columns([1.12, 1], gap="large")
+    left, right = st.columns([1.14, 1], gap="large", vertical_alignment="center")
     with left:
         st.markdown(ui.login_hero_html(), unsafe_allow_html=True)
     with right:
-        st.write("")
         with st.container(border=True):
             st.markdown(
                 '<div class="login-title">Sign in to your workspace</div>'
-                '<div class="login-sub">Use a demo account to explore the ERP intelligence platform.</div>',
+                '<div class="login-sub">Use your credentials or choose a demo role to explore the platform.</div>',
                 unsafe_allow_html=True,
             )
             with st.form("login_form", border=False):
-                username = st.text_input("Username", placeholder="admin", key="login_username")
-                password = st.text_input("Password", type="password", placeholder="Your password", key="login_password")
+                username = st.text_input("Username", placeholder="Enter username (e.g. admin)", key="login_username")
+                password = st.text_input("Password", type="password", placeholder="Enter your password", key="login_password")
+                st.markdown('<div style="height:0.25rem"></div>', unsafe_allow_html=True)
                 submitted = st.form_submit_button("Sign in", type="primary", width="stretch")
             if submitted:
                 user = authenticate(username, password)
@@ -99,14 +99,30 @@ def _login_page() -> None:
                     st.rerun()
                 else:
                     st.error("Invalid username or password. Please try again.")
+
             st.markdown(
-                '<div class="demo-creds"><b>Demo accounts</b><br/>'
-                "<code>admin</code> / <code>admin123</code> - full access including data management<br/>"
-                "<code>manager</code> / <code>manager123</code> - dashboards, assistant and reports<br/>"
-                "<code>analyst</code> / <code>analyst123</code> - dashboards and assistant only</div>",
+                '<div class="demo-creds">'
+                '<div class="demo-creds-title">Quick demo access</div>'
+                '<div class="demo-role-row"><span><code>admin</code> / <code>admin123</code></span><span>Full access + Data Mgmt</span></div>'
+                '<div class="demo-role-row"><span><code>manager</code> / <code>manager123</code></span><span>Dashboards, AI &amp; Reports</span></div>'
+                '<div class="demo-role-row"><span><code>analyst</code> / <code>analyst123</code></span><span>Dashboards &amp; AI Assistant</span></div>'
+                '</div>',
                 unsafe_allow_html=True,
             )
-        st.caption("Sessions are held in memory for this browser tab. Passwords are stored as salted PBKDF2 hashes in the local database.")
+            demo_cols = st.columns(3, gap="small")
+            for col, (label, d_user, d_pass) in zip(
+                demo_cols,
+                [("Admin", "admin", "admin123"), ("Manager", "manager", "manager123"), ("Analyst", "analyst", "analyst123")],
+            ):
+                with col:
+                    if st.button(label, key=f"quick_login_{d_user}", width="stretch"):
+                        user = authenticate(d_user, d_pass)
+                        if user:
+                            st.session_state["user"] = user
+                            st.session_state["authenticated"] = True
+                            st.session_state.pop("nav", None)
+                            st.rerun()
+        st.caption("Sessions stay in memory for this browser tab. Passwords are stored as salted PBKDF2 hashes in the local database.")
 
 
 def _apply_deep_link(user: dict) -> None:
@@ -187,11 +203,12 @@ def main() -> None:
         with st.expander("Technical details"):
             st.code(f"{type(exc).__name__}: {exc}")
 
-    st.markdown(
-        '<div style="text-align:center;color:#94A3B8;font-size:0.72rem;margin-top:2.2rem">'
-        "NexusERP Intelligence v1.0 · Synthetic ERP dataset · AI-assisted business intelligence for academic demonstration</div>",
-        unsafe_allow_html=True,
-    )
+    if page != "AI Business Assistant":
+        st.markdown(
+            '<div class="app-footer">'
+            "NexusERP Intelligence v1.0 &nbsp;·&nbsp; Synthetic ERP dataset &nbsp;·&nbsp; AI-assisted business intelligence for academic demonstration</div>",
+            unsafe_allow_html=True,
+        )
 
 
 main()

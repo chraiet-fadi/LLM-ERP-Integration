@@ -94,7 +94,9 @@ def _kpi_html(card: dict[str, Any]) -> str:
 
 
 def kpi_grid(cards: list[dict[str, Any]], columns: int = 4) -> None:
-    for start in range(0, len(cards), columns):
+    for row_idx, start in enumerate(range(0, len(cards), columns)):
+        if row_idx > 0:
+            st.markdown('<div class="kpi-row-gap"></div>', unsafe_allow_html=True)
         cols = st.columns(columns, gap="medium")
         for col, card in zip(cols, cards[start:start + columns]):
             with col:
@@ -168,7 +170,7 @@ def chart_from_spec(spec: dict[str, Any] | None, key: str | None = None) -> None
     """Render a tool chart specification produced by the analytics toolkit."""
     if not spec:
         return
-    from src.eda import AMBER, CHART_COLORS, EMERALD, INDIGO, SKY, _layout
+    from src.eda import CHART_COLORS, INDIGO, SKY, _hbar_left_margin, _layout
 
     kind = spec.get("type")
     if kind == "line":
@@ -177,41 +179,45 @@ def chart_from_spec(spec: dict[str, Any] | None, key: str | None = None) -> None
             line=dict(color=INDIGO, width=3), marker=dict(size=5, color=INDIGO),
             fill="tozeroy", fillcolor="rgba(79,70,229,0.08)",
         ))
-        _layout(fig, None, height=300, legend=False)
-        fig.update_xaxes(type="category", nticks=12)
-        fig.update_yaxes(tickprefix="$", tickformat=",.0f")
+        _layout(fig, None, height=310, legend=False, margin=dict(l=64, r=20, t=20, b=46))
+        fig.update_xaxes(type="category", nticks=12, automargin=True)
+        fig.update_yaxes(tickprefix="$", tickformat=",.0f", automargin=True)
     elif kind == "bar":
         orientation = spec.get("orientation", "v")
         values = spec.get("x", [])
         labels = spec.get("y", [])
         if orientation == "h":
-            text = [compact_money(v) if (spec.get("x_label") or "").lower().find("usd") >= 0 or "value" in (spec.get("x_label") or "").lower() or "revenue" in (spec.get("x_label") or "").lower() or "salary" in (spec.get("x_label") or "").lower() else f"{float(v):,.0f}" for v in values]
+            x_lbl = (spec.get("x_label") or "").lower()
+            is_money = any(tok in x_lbl for tok in ("usd", "value", "revenue", "salary", "spend", "profit"))
+            text = [compact_money(v) if is_money else f"{float(v):,.0f}" for v in values]
             fig = go.Figure(go.Bar(
                 x=values, y=labels, orientation="h", text=text, textposition="outside", cliponaxis=False,
                 marker_color=INDIGO, hovertemplate="<b>%{y}</b><br>%{x:,.2f}<extra></extra>",
             ))
-            _layout(fig, None, height=max(260, 30 * len(labels) + 70), legend=False)
-            fig.update_xaxes(visible=False)
-            fig.update_layout(margin=dict(l=10, r=60, t=20, b=10))
+            left_m = _hbar_left_margin(labels, minimum=125, maximum=210)
+            _layout(fig, None, height=max(260, 30 * len(labels) + 56), legend=False, margin=dict(l=left_m, r=68, t=18, b=14))
+            max_val = max((float(v) for v in values), default=1.0)
+            fig.update_xaxes(visible=False, range=[0, max_val * 1.25])
+            fig.update_yaxes(automargin=True)
         else:
             fig = go.Figure(go.Bar(
                 x=labels, y=values, text=[f"{float(v):,.0f}" for v in values], textposition="outside", cliponaxis=False,
                 marker_color=SKY, hovertemplate="<b>%{x}</b><br>%{y:,.2f}<extra></extra>",
             ))
-            _layout(fig, None, height=300, legend=False)
+            _layout(fig, None, height=300, legend=False, margin=dict(l=20, r=20, t=28, b=42))
             fig.update_yaxes(visible=False)
-            fig.update_layout(margin=dict(l=10, r=10, t=24, b=10))
+            fig.update_xaxes(automargin=True)
     elif kind == "pie":
         fig = go.Figure(go.Pie(
-            labels=spec.get("labels", []), values=spec.get("values", []), hole=0.58,
+            labels=spec.get("labels", []), values=spec.get("values", []), hole=0.60,
             marker=dict(colors=CHART_COLORS, line=dict(color="white", width=2)),
             textinfo="percent", hovertemplate="<b>%{label}</b><br>$%{value:,.0f} (%{percent})<extra></extra>",
         ))
-        _layout(fig, None, height=300, legend=True)
-        fig.update_layout(legend=dict(orientation="v", yanchor="middle", y=0.5, xanchor="left", x=1.0, font=dict(size=11)))
+        _layout(fig, None, height=300, legend=True, margin=dict(l=12, r=12, t=16, b=16))
+        fig.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.04, xanchor="center", x=0.5, font=dict(size=11)))
     else:
         return
-    kwargs: dict[str, Any] = {"width": "stretch", "theme": None, "config": {"displayModeBar": False}}
+    kwargs: dict[str, Any] = {"width": "stretch", "theme": None, "config": {"displayModeBar": False, "responsive": True}}
     if key:
         kwargs["key"] = key
     st.plotly_chart(fig, **kwargs)
@@ -270,12 +276,13 @@ def date_range_selector(key_prefix: str, min_date: date, max_date: date, default
     days = (end - start).days + 1
     with cols[3]:
         st.markdown(
-            f'<div style="padding-bottom:0.3rem"><div style="font-size:0.66rem;font-weight:700;letter-spacing:0.13em;'
-            f'text-transform:uppercase;color:#94A3B8;margin-bottom:0.25rem">Active period</div>'
-            f'<div style="font-size:0.88rem;font-weight:650;color:#0F172A">{start.strftime("%d %b %Y")} &rarr; {end.strftime("%d %b %Y")}</div>'
-            f'<div style="font-size:0.72rem;color:#94A3B8">{days:,} days · relative presets anchor to the latest data date</div></div>',
+            f'<div class="period-chip">'
+            f'<div class="period-chip-label">Active period</div>'
+            f'<div class="period-chip-value">{start.strftime("%d %b %Y")} &rarr; {end.strftime("%d %b %Y")}</div>'
+            f'<div class="period-chip-sub">{days:,} days · relative presets anchor to the latest data date</div></div>',
             unsafe_allow_html=True,
         )
+    st.markdown('<div style="height:0.55rem"></div>', unsafe_allow_html=True)
     return start, end, f"{start.strftime('%d %b %Y')} to {end.strftime('%d %b %Y')}"
 
 
@@ -293,16 +300,24 @@ def login_hero_html() -> str:
         f'<div><div class="login-feature-title">{_esc(title)}</div><div class="login-feature-text">{_esc(text)}</div></div></div>'
         for name, title, text in features
     )
+    stats_html = (
+        '<div class="login-stats">'
+        '<div><div class="login-stat-val">125K+</div><div class="login-stat-lbl">ERP records</div></div>'
+        '<div><div class="login-stat-val">5</div><div class="login-stat-lbl">Core modules</div></div>'
+        '<div><div class="login-stat-val">100%</div><div class="login-stat-lbl">Verified SQL/KPIs</div></div>'
+        '</div>'
+    )
     return (
         '<div class="login-hero"><div>'
-        f'<div class="login-brand"><div class="login-brand-mark">{icon("chart", 18)}</div>'
+        f'<div class="login-brand"><div class="login-brand-mark">{icon("chart", 19)}</div>'
         '<div><div class="login-brand-name">NexusERP Intelligence</div>'
-        '<div style="font-size:0.64rem;letter-spacing:0.14em;text-transform:uppercase;color:#818CF8;font-weight:600">AI Business Intelligence Platform</div></div></div>'
+        '<div style="font-size:0.63rem;letter-spacing:0.15em;text-transform:uppercase;color:#818CF8;font-weight:700">AI Business Intelligence Platform</div></div></div>'
         '<h1>Enterprise intelligence,<br/>powered by your data.</h1>'
         '<p>Unify sales, inventory, finance, HR and procurement in one workspace and ask questions in natural language. '
         'The AI assistant retrieves verified figures from the ERP database and turns them into clear, defensible answers.</p>'
         f'{feature_html}</div>'
-        '<div style="font-size:0.72rem;color:#818CF8;letter-spacing:0.04em">Five ERP modules &nbsp;·&nbsp; AI business assistant &nbsp;·&nbsp; PDF &amp; CSV reporting</div>'
+        f'<div>{stats_html}'
+        '<div style="font-size:0.71rem;color:#818CF8;letter-spacing:0.04em;margin-top:0.85rem">Five ERP modules &nbsp;·&nbsp; AI business assistant &nbsp;·&nbsp; PDF &amp; CSV reporting</div></div>'
         '</div>'
     )
 
