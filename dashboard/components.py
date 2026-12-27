@@ -77,19 +77,17 @@ def insight(title: str, body_html: str, tone: str = "info", icon_name: str = "sp
 # KPI cards
 # ---------------------------------------------------------------------------
 def _kpi_html(card: dict[str, Any]) -> str:
-    accent = card.get("accent", "#4F46E5")
-    icon_bg = card.get("icon_bg") or _tint(accent, 0.12)
     tone = card.get("delta_tone", "flat")
-    arrow = {"up": "&#9650;", "down": "&#9660;"}.get(tone, "")
+    arrow = {"up": "&#8593;", "down": "&#8595;"}.get(tone, "")
     delta_html = ""
     if card.get("delta"):
         delta_html = f'<div class="kpi-delta {tone}">{arrow} {_esc(card["delta"])}</div>'
     note_html = f'<div class="kpi-note">{_esc(card["note"])}</div>' if card.get("note") else ""
     return (
-        f'<div class="kpi-card" style="--accent:{accent};--icon-bg:{icon_bg}">'
-        f'<div class="kpi-top"><div class="kpi-label">{_esc(card["label"])}</div>'
-        f'<div class="kpi-icon">{icon(card.get("icon", "chart"), 16)}</div></div>'
-        f'<div class="kpi-value">{_esc(card["value"])}</div>{delta_html}{note_html}</div>'
+        f'<div class="kpi-card">'
+        f'<div><div class="kpi-top"><div class="kpi-label">{_esc(card["label"])}</div>'
+        f'<div class="kpi-icon">{icon(card.get("icon", "chart"), 14, 1.6)}</div></div>'
+        f'<div class="kpi-value">{_esc(card["value"])}</div>{delta_html}</div>{note_html}</div>'
     )
 
 
@@ -290,43 +288,37 @@ def date_range_selector(key_prefix: str, min_date: date, max_date: date, default
 # Branding / login / sidebar HTML
 # ---------------------------------------------------------------------------
 def login_hero_html() -> str:
-    features = [
-        ("spark", "Natural-language analytics", "Ask about sales, stock, profit, people and suppliers in plain English."),
-        ("shield", "Verified numbers only", "Every figure is computed by validated analytics tools over the ERP database."),
-        ("bolt", "Actionable recommendations", "Rule-based insights with evidence, business impact and suggested next steps."),
+    modules = [
+        ("01", "Sales & Revenue", "Orders, margins, customers"),
+        ("02", "Inventory Control", "Stock levels, reorder alerts"),
+        ("03", "Financial Ledger", "P&L, opex, receivables aging"),
+        ("04", "Human Resources", "Headcount, payroll, attendance"),
+        ("05", "Procurement", "Suppliers, lead times, POs"),
     ]
-    feature_html = "".join(
-        f'<div class="login-feature"><div class="login-feature-icon">{icon(name, 16)}</div>'
-        f'<div><div class="login-feature-title">{_esc(title)}</div><div class="login-feature-text">{_esc(text)}</div></div></div>'
-        for name, title, text in features
-    )
-    stats_html = (
-        '<div class="login-stats">'
-        '<div><div class="login-stat-val">125K+</div><div class="login-stat-lbl">ERP records</div></div>'
-        '<div><div class="login-stat-val">5</div><div class="login-stat-lbl">Core modules</div></div>'
-        '<div><div class="login-stat-val">100%</div><div class="login-stat-lbl">Verified SQL/KPIs</div></div>'
-        '</div>'
+    index_html = "".join(
+        f'<div class="login-index-row">'
+        f'<div><span class="login-index-num">{num}</span><span class="login-index-name">{_esc(name)}</span></div>'
+        f'<div class="login-index-desc">{_esc(desc)}</div></div>'
+        for num, name, desc in modules
     )
     return (
         '<div class="login-hero"><div>'
-        f'<div class="login-brand"><div class="login-brand-mark">{icon("chart", 19)}</div>'
-        '<div><div class="login-brand-name">NexusERP Intelligence</div>'
-        '<div style="font-size:0.63rem;letter-spacing:0.15em;text-transform:uppercase;color:#818CF8;font-weight:700">AI Business Intelligence Platform</div></div></div>'
-        '<h1>Enterprise intelligence,<br/>powered by your data.</h1>'
-        '<p>Unify sales, inventory, finance, HR and procurement in one workspace and ask questions in natural language. '
-        'The AI assistant retrieves verified figures from the ERP database and turns them into clear, defensible answers.</p>'
-        f'{feature_html}</div>'
-        f'<div>{stats_html}'
-        '<div style="font-size:0.71rem;color:#818CF8;letter-spacing:0.04em;margin-top:0.85rem">Five ERP modules &nbsp;·&nbsp; AI business assistant &nbsp;·&nbsp; PDF &amp; CSV reporting</div></div>'
+        '<div class="login-brand"><div class="login-brand-mark">N</div>'
+        '<div><div class="login-brand-name">NexusERP</div>'
+        '<div style="font-family:var(--mono);font-size:0.6rem;letter-spacing:0.12em;text-transform:uppercase;color:#7A7870">Operations &amp; BI Desk</div></div></div>'
+        '<h1>Structured ERP reporting with verified natural-language queries.</h1>'
+        '<p>One workspace across five operational modules. Every figure returned by the assistant is computed directly from SQLite via validated Python tools — no fabricated numbers.</p>'
+        f'<div class="login-index">{index_html}</div></div>'
+        '<div class="login-meta">SQLite &nbsp;·&nbsp; 125,222 records &nbsp;·&nbsp; PBKDF2 Auth &nbsp;·&nbsp; PDF &amp; CSV Export</div>'
         '</div>'
     )
 
 
 def sidebar_brand_html() -> str:
     return (
-        f'<div class="side-brand"><div class="side-brand-mark">{icon("chart", 19)}</div>'
+        '<div class="side-brand"><div class="side-brand-mark">N</div>'
         '<div><div class="side-brand-name">NexusERP</div>'
-        '<div class="side-brand-sub">Intelligence</div></div></div>'
+        '<div class="side-brand-sub">BI Operations</div></div></div>'
     )
 
 
